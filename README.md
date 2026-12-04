@@ -75,13 +75,13 @@ No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-p
 <!-- ======================================================================= -->
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/dc098add-84ec-4206-91e5-18b1b6770b72" width="32%" />
-  <img src="https://github.com/user-attachments/assets/c87aadab-bc18-41a6-bb2f-2dd9e7bd1d96" width="32%" />
-  <img src="https://github.com/user-attachments/assets/395505e0-650b-4450-b770-3ae0fd31f686" width="32%" />
+  <img src="1.jpg" width="32%" />
+  <img src="2.jpg" width="32%" />
+  <img src="3.jpg" width="32%" />
   <br />
-  <img src="https://github.com/user-attachments/assets/f0b39c1c-6d9e-4136-aa4a-ddd9f5edb065" width="32%" />
-  <img src="https://github.com/user-attachments/assets/c700d203-7fe4-4967-8f51-83ca079f5128" width="32%" />
-  <img src="https://github.com/user-attachments/assets/54d8b6a8-91ef-4264-9e48-2216a581c387" width="32%" />
+  <img src="4.jpg" width="32%" />
+  <img src="5.jpg" width="32%" />
+  <img src="6.jpg" width="32%" />
 </div>
 ---
 
