@@ -73,22 +73,15 @@ No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-p
 <!-- ======================================================================= -->
 <!-- SCREENSHOTS: Add your screenshot paths inside the src="" attributes below -->
 <!-- ======================================================================= -->
-## 📸 Showcase
 
 <div align="center">
-  <img src=" <img width="1080" height="2312" alt="Screenshot_20261204_111029" src="https://github.com/user-attachments/assets/dc098add-8dec-420a-91e5-18b1b6770a72" />
-" width="32%" />
-  <img src="<img width="1080" height="2312" alt="Screenshot_20261204_112118" src="https://github.com/user-attachments/assets/c87aadab-bc18-41a6-bb2f-2d60e7dd1d96" />
- " width="32%" />
-  <img src=" <img width="1080" height="2312" alt="Screenshot_20261204_111053" src="https://github.com/user-attachments/assets/395505a0-658b-4d50-b770-3aa0fd311f86" />
-" width="32%" />
+  <img src="https://github.com/user-attachments/assets/dc098add-84ec-4206-91e5-18b1b6770b72" width="32%" />
+  <img src="https://github.com/user-attachments/assets/c87aadab-bc18-41a6-bb2f-2dd9e7bd1d96" width="32%" />
+  <img src="https://github.com/user-attachments/assets/395505e0-650b-4450-b770-3ae0fd31f686" width="32%" />
   <br />
-  <img src="<img width="1080" height="2312" alt="Screenshot_20261204_111045" src="https://github.com/user-attachments/assets/f0b39c1c-6d9a-4136-aa4b-dd9f5eedb065" />
- " width="32%" />
-  <img src="<img width="1080" height="2312" alt="Screenshot_20261204_114739" src="https://github.com/user-attachments/assets/c700d2b3-7fe4-49d7-af61-83ca0795a128" />
- " width="32%" />
-  <img src=" <img width="1080" height="2312" alt="Screenshot_20261204_111101" src="https://github.com/user-attachments/assets/54d8b6a0-91ef-4264-9e48-2216d581c387" />
-" width="32%" />
+  <img src="https://github.com/user-attachments/assets/f0b39c1c-6d9e-4136-aa4a-ddd9f5edb065" width="32%" />
+  <img src="https://github.com/user-attachments/assets/c700d203-7fe4-4967-8f51-83ca079f5128" width="32%" />
+  <img src="https://github.com/user-attachments/assets/54d8b6a8-91ef-4264-9e48-2216a581c387" width="32%" />
 </div>
 ---
 
