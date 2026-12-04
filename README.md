@@ -77,32 +77,14 @@ No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-p
 <div align="center">
   <table>
     <tr>
-      <td width="33%" align="center">
-        <img src="assets/screenshots/jpg1.jpg" alt="Screen 1" width="100%" style="border-radius: 16px;" /><br />
-        <sub><b>Library</b></sub>
-      </td>
-      <td width="33%" align="center">
-        <img src="assets/screenshots/jpg2.jpg" alt="Screen 2" width="100%" style="border-radius: 16px;" /><br />
-        <sub><b>Player</b></sub>
-      </td>
-      <td width="33%" align="center">
-        <img src="assets/screenshots/jpg3.jpg" alt="Screen 3" width="100%" style="border-radius: 16px;" /><br />
-        <sub><b>Home</b></sub>
-      </td>
+      <td width="33%" align="center"><img src="assets/screenshots/jpg1.jpg" alt="Screen 1" width="100%" style="border-radius: 16px;" /></td>
+      <td width="33%" align="center"><img src="assets/screenshots/jpg2.jpg" alt="Screen 2" width="100%" style="border-radius: 16px;" /></td>
+      <td width="33%" align="center"><img src="assets/screenshots/jpg3.jpg" alt="Screen 3" width="100%" style="border-radius: 16px;" /></td>
     </tr>
     <tr>
-      <td width="33%" align="center">
-        <img src="assets/screenshots/jpg4.jpg" alt="Screen 4" width="100%" style="border-radius: 16px;" /><br />
-        <sub><b>Search</b></sub>
-      </td>
-      <td width="33%" align="center">
-        <img src="assets/screenshots/jpg5.jpg" alt="Screen 5" width="100%" style="border-radius: 16px;" /><br />
-        <sub><b>Equalizer</b></sub>
-      </td>
-      <td width="33%" align="center">
-        <img src="assets/screenshots/jpg6.jpg" alt="Screen 6" width="100%" style="border-radius: 16px;" /><br />
-        <sub><b>Settings</b></sub>
-      </td>
+      <td width="33%" align="center"><img src="assets/screenshots/jpg4.jpg" alt="Screen 4" width="100%" style="border-radius: 16px;" /></td>
+      <td width="33%" align="center"><img src="assets/screenshots/jpg5.jpg" alt="Screen 5" width="100%" style="border-radius: 16px;" /></td>
+      <td width="33%" align="center"><img src="assets/screenshots/jpg6.jpg" alt="Screen 6" width="100%" style="border-radius: 16px;" /></td>
     </tr>
   </table>
 </div>
