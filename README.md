@@ -1,4 +1,5 @@
-<div align="center">
+<img width="670" height="162" alt="Screenshot_20261204_110931" src="https://github.com/user-attachments/assets/f462b98d-c77e-4e5f-a600-f243e8757b71" />
+
 
 <!-- ======================================================================= -->
 <!-- APP LOGO: Replace the src path below with your logo (e.g. assets/logo.png) -->
