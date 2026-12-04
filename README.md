@@ -4,7 +4,6 @@
 <!-- ======================================================================= -->
 <!-- APP LOGO: Replace the src path below with your logo (e.g. assets/logo.png) -->
 <!-- ======================================================================= -->
-<img src="" width="120" height="120" alt="FakayaaTunes Logo" />
 
 # FakayaaTunes
 
