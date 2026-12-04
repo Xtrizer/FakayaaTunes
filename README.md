@@ -73,39 +73,23 @@ No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-p
 <!-- ======================================================================= -->
 <!-- SCREENSHOTS: Add your screenshot paths inside the src="" attributes below -->
 <!-- ======================================================================= -->
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <img src="" alt="Home Feed & Daily Mixes" width="100%" /><br />
-        <b>Home & Daily Discovery</b>
-      </td>
-      <td align="center" width="33%">
-        <img src="" alt="Main Player & Glass UI" width="100%" /><br />
-        <b>Main Player (Glass UI)</b>
-      </td>
-      <td align="center" width="33%">
-        <img src="" alt="Queue & Up Next Sheet" width="100%" /><br />
-        <b>Interactive Queue Sheet</b>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="33%">
-        <img src="" alt="Vinyl Disc Library" width="100%" /><br />
-        <b>Vinyl Disc Library</b>
-      </td>
-      <td align="center" width="33%">
-        <img src="" alt="Multi-Source Search & Moods" width="100%" /><br />
-        <b>Search & Daily Moods</b>
-      </td>
-      <td align="center" width="33%">
-        <img src="" alt="Equalizer & AudioFX" width="100%" /><br />
-        <b>Equalizer & Bass Boost</b>
-      </td>
-    </tr>
-  </table>
-</div>
+## 📸 Showcase
 
+<div align="center">
+  <img src=" <img width="1080" height="2312" alt="Screenshot_20261204_111029" src="https://github.com/user-attachments/assets/dc098add-8dec-420a-91e5-18b1b6770a72" />
+" width="32%" />
+  <img src="<img width="1080" height="2312" alt="Screenshot_20261204_112118" src="https://github.com/user-attachments/assets/c87aadab-bc18-41a6-bb2f-2d60e7dd1d96" />
+ " width="32%" />
+  <img src=" <img width="1080" height="2312" alt="Screenshot_20261204_111053" src="https://github.com/user-attachments/assets/395505a0-658b-4d50-b770-3aa0fd311f86" />
+" width="32%" />
+  <br />
+  <img src="<img width="1080" height="2312" alt="Screenshot_20261204_111045" src="https://github.com/user-attachments/assets/f0b39c1c-6d9a-4136-aa4b-dd9f5eedb065" />
+ " width="32%" />
+  <img src="<img width="1080" height="2312" alt="Screenshot_20261204_114739" src="https://github.com/user-attachments/assets/c700d2b3-7fe4-49d7-af61-83ca0795a128" />
+ " width="32%" />
+  <img src=" <img width="1080" height="2312" alt="Screenshot_20261204_111101" src="https://github.com/user-attachments/assets/54d8b6a0-91ef-4264-9e48-2216d581c387" />
+" width="32%" />
+</div>
 ---
 
 ## ✨ Key Features
