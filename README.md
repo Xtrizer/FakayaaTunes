@@ -1,5 +1,36 @@
-  <img width="670" height="162" alt="Screenshot_20261204_110931" src="https://github.com/user-attachments/assets/f462b98d-c77e-4e5f-a600-f243e8757b71" />
+<div align="center">
 
+  <img width="670" height="162" alt="FakayaaTunes Logo" src="https://github.com/user-attachments/assets/f462b98d-c77e-4e5f-a600-f243e8757b71" />
+
+  <h1>FakayaaTunes</h1>
+
+  <p>
+    <strong>A hybrid music client for Android focused on clean Glassmorphism aesthetics, tactile vinyl physics, and seamless multi-source streaming.</strong>
+  </p>
+
+  <p>
+    <em>Adaptive Cover Colors + Vinyl Disc Library + YouTube Music + SoundCloud + Audius + Built-in AudioFX</em>
+  </p>
+
+  <p>
+    <a href="#showcase">Showcase</a> •
+    <a href="#key-features">Features</a> •
+    <a href="#download--installation">Download</a> •
+    <a href="#architecture--tech-stack">Architecture</a> •
+    <a href="#open-source-credits">Open-Source</a> •
+    <a href="#license--legal-disclaimer">License</a>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/RELEASE-V0.1.0--BETA.1-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Release" />
+    <img src="https://img.shields.io/badge/STATUS-PUBLIC%20BETA%201-F59E0B?style=for-the-badge" alt="Status" />
+    <img src="https://img.shields.io/badge/LICENSE-GPLV3-A855F7?style=for-the-badge&logo=gnu&logoColor=white" alt="License" />
+    <img src="https://img.shields.io/badge/PLATFORM-ANDROID%208.0%2B-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Platform" />
+    <br />
+    <img src="https://img.shields.io/badge/SOURCE-OPEN%20SOURCE-22C55E?style=for-the-badge" alt="Open Source" />
+  </p>
+
+</div>
 
 <!-- ======================================================================= -->
 <!-- APP LOGO: Replace the src path below with your logo (e.g. assets/logo.png) -->
