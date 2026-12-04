@@ -75,13 +75,19 @@ No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-p
 <!-- ======================================================================= -->
 
 <div align="center">
-  <img src="1.jpg" width="32%" />
-  <img src="2.jpg" width="32%" />
-  <img src="3.jpg" width="32%" />
+  <img src="<img width="1080" height="2312" alt="jpg1" src="https://github.com/user-attachments/assets/26789727-dc3c-4a7d-bc80-552ff1869c8f" />
+  " width="32%" />
+  <img src="<img width="1080" height="2312" alt="jpg2" src="https://github.com/user-attachments/assets/a7c7f230-a3f5-4372-944c-25fd1f23df47" />
+" width="32%" />
+  <img src="<img width="1080" height="2312" alt="jpg3" src="https://github.com/user-attachments/assets/f8b0c2ab-02a8-4038-935d-f0b3f4ccb24c" />
+" width="32%" />
   <br />
-  <img src="4.jpg" width="32%" />
-  <img src="5.jpg" width="32%" />
-  <img src="6.jpg" width="32%" />
+  <img src="<img width="1080" height="2312" alt="jpg4" src="https://github.com/user-attachments/assets/c69356b6-cfad-4766-85cb-04f228db5904" />
+" width="32%" />
+  <img src="<img width="1080" height="2312" alt="jpg5" src="https://github.com/user-attachments/assets/f75d14ea-0858-4417-a629-d6bcb6da10d0" />
+" width="32%" />
+  <img src="<img width="1080" height="2312" alt="jpg6" src="https://github.com/user-attachments/assets/c292ae47-c688-4947-a6a1-d3a604967bc8" />
+" width="32%" />
 </div>
 ---
 
