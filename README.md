@@ -54,6 +54,7 @@
 
 </div>
 
+---
 
 ## ☀️ About the Project
 
@@ -93,7 +94,6 @@ No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-p
 
 ### 🎛️ Hybrid Playback Engine, Hi-Res FLAC & AudioFX
 * **Dual-Engine & Lossless Routing:** Seamlessly routes local audio files, **Hi-Res FLAC** streams, SoundCloud streams, and Audius tracks through **AndroidX Media3 (`ExoPlayer`)** with chunked streaming and automatic network stall recovery, while routing YouTube Music tracks through an optimized, pre-warmed Chromium audio engine.
-* **SponsorBlock (Always On):** Automatically skips non-music segments (intros, outros, sponsors, self-promo) in YouTube tracks with customizable skip categories.
 * **Smart Adaptive Stream Cache:** Intelligent disk caching with adaptive storage limits, stable CDN keys, and self-healing recovery for corrupt cache entries.
 * **Data-Saver Network Filtering:** Switches away from lossless FLAC on metered data and blocks unnecessary images, fonts, ads, and telemetry beacons during online playback—cutting bandwidth usage by over 70%.
 * **Stream URL Prefetching:** Background `N+2` stream resolution for upcoming tracks to ensure near-instant track transitions.
@@ -108,7 +108,7 @@ No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-p
 * **Daily-Seeded Feeds & Your Mix:** Personalized *Your Mix*, *Trending Now*, *Artists* (with album & track browsing), *More to Explore*, *New Releases*, and curated *Mood & Genre Categories* that refresh daily.
 
 ### 📻 Sharing Wall & Nearby Drop
-* **Decentralized Community Wall:** Discover and share rare, unreleased, live, remix, classic, and acoustic tracks via Nostr relays with tag filtering, slim capsule search, one-tap play/shuffle, downloading, and author/admin deletion (NIP-09).
+* **Decentralized Community Wall:** Discover and share rare, unreleased, live, remix, classic, and acoustic tracks via Nostr relays with tag filtering, slim capsule search, one-tap play/shuffle, downloading, and author deletion (NIP-09).
 * **Nearby Drop & Private Sharing:** Transfer songs directly to nearby phones over Bluetooth/Wi-Fi or share audio files privately with a clean frosted-glass chooser.
 
 ### 💿 Tactile Vinyl Library, Playlists & Tag Editor
