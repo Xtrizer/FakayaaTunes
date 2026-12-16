@@ -47,7 +47,7 @@
 <p>
   <img src="https://img.shields.io/badge/RELEASE-v0.1.0--Beta.1-blueviolet?style=for-the-badge&logo=github" alt="Release Beta 1" />
   <img src="https://img.shields.io/badge/STATUS-PUBLIC%20BETA%201-orange?style=for-the-badge" alt="Public Beta 1" />
-  <img src="https://img.shields.io/badge/LICENSE-GPLv3-blue?style=for-the-badge" alt="License GPLv3" />
+  <img src="https://img.shields.io/badge/LICENSE-GPLv3-blue?style=for-the-badge&logo=gnu" alt="License GPLv3" />
   <img src="https://img.shields.io/badge/PLATFORM-ANDROID%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/SOURCE-OPEN%20SOURCE-success?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
 </p>
@@ -92,28 +92,45 @@ No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-p
 
 ## ✨ Key Features
 
-### 🎛️ Hybrid Playback Engine & AudioFX
-* **Dual-Engine Routing:** Seamlessly routes local audio files, SoundCloud streams, and Audius tracks through **AndroidX Media3 (`ExoPlayer`)**, while routing YouTube Music tracks through an optimized, pre-warmed Chromium audio engine.
-* **Data-Saver Network Filtering:** Intercepts and blocks unnecessary images, fonts, ads, and telemetry beacons during online playback—cutting bandwidth usage by over 70%.
-* **Stream URL Prefetching:** Background `N+2` stream resolution for upcoming SoundCloud tracks to ensure near-instant track transitions.
-* **Built-in AudioFX Suite:** Hardware-backed multi-band Equalizer with presets, dedicated Bass Boost, and Virtualizer (Surround Sound) applied across both local and online playback.
-* **Unified MediaSession (`HybridSessionPlayer`):** Full lock-screen artwork, notification controls, audio focus handling, and Bluetooth headset button support across all sources.
+### 🎛️ Hybrid Playback Engine, Hi-Res FLAC & AudioFX
+* **Dual-Engine & Lossless Routing:** Seamlessly routes local audio files, **Hi-Res FLAC** streams, SoundCloud streams, and Audius tracks through **AndroidX Media3 (`ExoPlayer`)** with chunked streaming and automatic network stall recovery, while routing YouTube Music tracks through an optimized, pre-warmed Chromium audio engine.
+* **SponsorBlock (Always On):** Automatically skips non-music segments (intros, outros, sponsors, self-promo) in YouTube tracks with customizable skip categories.
+* **Smart Adaptive Stream Cache:** Intelligent disk caching with adaptive storage limits, stable CDN keys, and self-healing recovery for corrupt cache entries.
+* **Data-Saver Network Filtering:** Switches away from lossless FLAC on metered data and blocks unnecessary images, fonts, ads, and telemetry beacons during online playback—cutting bandwidth usage by over 70%.
+* **Stream URL Prefetching:** Background `N+2` stream resolution for upcoming tracks to ensure near-instant track transitions.
+* **Built-in AudioFX, DSP & Playback Tools:** Hardware-backed multi-band Equalizer with presets, Bass Boost, Virtualizer (Surround Sound), custom **DSP Audio Processor**, **Loudness Normalization**, **Gapless / Crossfade**, **Speed & Pitch controls**, and a **Sleep Timer**.
+* **Android Auto, Widget & Voice Control:** Full **Android Auto** media library support, a **Home Screen Widget**, Google Assistant `"Play ..."` intent support, lock-screen artwork, audio output routing (Speaker / Bluetooth), and headset button controls.
 
-### 🌐 Multi-Source Catalog & Daily Discovery
-* **YouTube Music Integration:** Songs-only search filtering (`WEB_REMIX`), automatic *Up-Next* continuous radio queues (`RDAMVM`), and direct YouTube/YouTube Music URL playback.
-* **SoundCloud & Audius Support:** Dedicated search tabs for SoundCloud tracks/remixes (with automatic `client_id` rotation) and free independent music on Audius.
-* **Daily-Seeded Feeds:** *Trending Now*, *More to Explore*, *New Releases*, and 9 curated *Mood & Genre Categories* (Focus, Gaming, Party, Romance, Sad, Sleep, Workout, Chill, Arabic) refresh automatically every day without requiring app updates.
+### 🌐 Multi-Source Catalog, Song Radar & Lyrics
+* **YouTube Music, SoundCloud & Audius:** Songs-only search filtering (`WEB_REMIX`), automatic *Up-Next* continuous radio queues (`RDAMVM`), SoundCloud track/remix search (with automatic `client_id` rotation), and free independent music on Audius.
+* **Spotify & YouTube Playlist Importer:** Import playlists directly from **Spotify** or **YouTube / YouTube Music** links with automatic track matching.
+* **Song Radar & Voice Search:** Built-in microphone **Song Recognition** (`SongRecognizer`) to identify songs playing around you, plus in-app **Voice Search**.
+* **Synchronized Lyrics & Lyric Cards:** Real-time synced lyrics (`LRC` & `TTML`) with a built-in **Lyric Card Sharer** to export stylized quote cards.
+* **Daily-Seeded Feeds & Your Mix:** Personalized *Your Mix*, *Trending Now*, *Artists* (with album & track browsing), *More to Explore*, *New Releases*, and curated *Mood & Genre Categories* that refresh daily.
 
-### 💿 Tactile Vinyl Library & Local Audio
+### 📻 Sharing Wall & Nearby Drop
+* **Decentralized Community Wall:** Discover and share rare, unreleased, live, remix, classic, and acoustic tracks via Nostr relays with tag filtering, slim capsule search, one-tap play/shuffle, downloading, and author/admin deletion (NIP-09).
+* **Nearby Drop & Private Sharing:** Transfer songs directly to nearby phones over Bluetooth/Wi-Fi or share audio files privately with a clean frosted-glass chooser.
+
+### 💿 Tactile Vinyl Library, Playlists & Tag Editor
 * **Interactive Vinyl Carousel:** Browse your device's music library through spinning vinyl records synced to playback state.
-* **Drag-and-Drop Queue Reordering:** Reorder both your local library and active online playback queues with persistent ordering.
-* **Smart Library Filtering:** Toggle individual storage folders on/off and automatically hide short audio clips (ringtones & voice notes).
-* **Persistent Favorites:** Save both local and online tracks into a permanent Favorites collection that remains accessible even if source folders change.
+* **Custom Playlists & Download Destination:** Create and manage local playlists mixing phone songs and FakayaaTunes downloads, with a frosted-glass **Download Destination** picker (FakayaaTunes folder, custom folder, or playlist).
+* **Custom Album Art & Tag Editor:** Edit song title, artist, album, and pick custom album cover art for both phone songs and downloaded tracks.
+* **In-Library Search & Smart Sorting:** Instant slim capsule search bar (and inline header search in landscape) plus smart natural sorting by *Time Added*, *Date Added (Oldest)*, *Name*, *File Size*, *Duration*, or *Custom* drag-and-drop reordering.
+* **Offline Cache, Listening Recap & Backup:** Manage cached offline audio, view your **Listening Recap** stats, connect **Last.fm Scrobbler** (`Now Playing` + `Scrobble`), share/restore Favorites & Downloads lists, export/restore full JSON backups, and check for **In-App Updates** directly from GitHub Releases.
 
-### 🎨 Adaptive Glassmorphism & Fluid Motion
-* **Dynamic Cover Palette:** Real-time color extraction from the active track's artwork dynamically themes backgrounds, buttons, and highlights—or switch to a custom accent color or a pure Dark theme.
-* **Gesture-Driven Player:** Swipe up to expand the translucent glass queue sheet, or swipe down anywhere to smoothly dismiss the player.
-* **Zero-Cost Blur Opening:** Lightweight frosted-glass splash transition and optimized Compose state reads for smooth 60/120fps performance.
+### 🎨 Adaptive Glassmorphism, 120Hz & Customization
+* **4 Theme Modes & Tinted Frosted Glass:** Switch between **Cover** (dynamic artwork palette), **Dark**, **AMOLED**, and **Solid Color** (with a custom color picker), plus **3 Glass Styles** (*Flat*, *Soft*, *Frosted*)—with the Bottom Bar, Mini Player, and glass dropdown menus dynamically tinted to match your active theme.
+* **4 Player SeekBar Styles & Custom Colors:** Choose between **Classic**, **Google Wave** (animated zigzag wave + ball), **Spotify**, and **Apple Music** sliders, colored by your Accent or any custom color.
+* **Full Landscape Support & 120Hz Smoothness:** Dedicated two-pane split layouts for Player, Library, Search, and Wall, paired with native **120Hz / high refresh rate** display mode locking and GPU-cached backdrop blur.
+* **5 Custom App Icons:** Switch between *Classic*, *Ocean*, *Sunset*, *Violet*, and *Light* launcher icons.
+
+### 🐛 Bug Fixes & Stability Improvements (vs v1.1)
+* Fixed a crash when filtering the Library carousel with search queries (`VinylCarousel` index bounds).
+* Fixed category chips overflowing over the vinyl disc area and improved two-pane alignment in landscape mode.
+* Fixed soft keyboard overlap on modal frosted-glass dialogs (`Create Playlist`, `Tag Editor`, `Download Destination`).
+* Removed accidental long-press menu triggers on drag-to-reorder song rows while keeping the `⋮` options button.
+* Hardened stream cache self-healing, network stall recovery, and release build stability.
 
 ---
 
