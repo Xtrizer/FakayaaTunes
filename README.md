@@ -54,7 +54,6 @@
 
 </div>
 
----
 
 ## ☀️ About the Project
 
