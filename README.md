@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.gif" alt="FakayaaTunes logo" width="280" />
+</p>
+
 <div align="center">
 
   <img width="2616" height="748" alt="Screenshot_20261227_182029" src="https://github.com/user-attachments/assets/20a87710-9176-4614-86ce-bf3730eca2f9" />
