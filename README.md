@@ -40,26 +40,6 @@
 <!-- APP LOGO: Replace the src path below with your logo (e.g. assets/logo.png) -->
 <!-- ======================================================================= -->
 
-  # FakayaaTunes
-
-**A hybrid music client for Android focused on clean Glassmorphism aesthetics, tactile vinyl physics, and seamless multi-source streaming.**
-
-*Adaptive Cover Colors + Vinyl Disc Library + YouTube Music + SoundCloud + Audius + Built-in AudioFX*
-
-[Showcase](#-showcase) • [Features](#-key-features) • [Download](#-download--installation) • [Architecture](#-architecture--tech-stack) • [Open-Source](#-acknowledgments-open-source-credits) • [License](#-license--legal-disclaimer)
-
-<p>
-  <img src="https://img.shields.io/badge/RELEASE-v0.1.0--Beta.1-blueviolet?style=for-the-badge&logo=github" alt="Release Beta 1" />
-  <img src="https://img.shields.io/badge/STATUS-PUBLIC%20BETA%201-orange?style=for-the-badge" alt="Public Beta 1" />
-  <img src="https://img.shields.io/badge/LICENSE-GPLv3-blue?style=for-the-badge&logo=gnu" alt="License GPLv3" />
-  <img src="https://img.shields.io/badge/PLATFORM-ANDROID%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" />
-  <img src="https://img.shields.io/badge/SOURCE-OPEN%20SOURCE-success?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
-</p>
-
-</div>
-
----
-
 ## ☀️ About the Project
 
 **FakayaaTunes** is an independent, open-source Android music player that unites your local offline audio library with online music discovery and streaming from **YouTube Music**, **SoundCloud**, and **Audius** inside a single, fluid interface.
