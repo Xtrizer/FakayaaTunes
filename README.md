@@ -2,8 +2,6 @@
   <img width="546" height="368" alt="logo" src="https://github.com/user-attachments/assets/680c276c-97d5-40da-9d91-5377f8e9cc58" />
 </p>
 
-
-
 <div align="center">
 
   <img width="2616" height="748" alt="Screenshot_20261227_182029" src="https://github.com/user-attachments/assets/20a87710-9176-4614-86ce-bf3730eca2f9" />
@@ -38,6 +36,11 @@
 
 </div>
 
+<p>
+  <a href="https://xtrizer.github.io/FakayaaTunes/">
+    <img src="https://img.shields.io/badge/WEBSITE-VISIT-E6C7C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+</p>
 <!-- ======================================================================= -->
 <!-- APP LOGO: Replace the src path below with your logo (e.g. assets/logo.png) -->
 <!-- ======================================================================= -->
