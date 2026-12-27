@@ -32,15 +32,13 @@
     <img src="https://img.shields.io/badge/PLATFORM-ANDROID%208.0%2B-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Platform" />
     <br />
     <img src="https://img.shields.io/badge/SOURCE-OPEN%20SOURCE-22C55E?style=for-the-badge" alt="Open Source" />
+   <a href="https://xtrizer.github.io/FakayaaTunes/">
+    <img src="https://img.shields.io/badge/WEBSITE-VISIT-E6C7C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
   </p>
 
 </div>
 
-<p>
-  <a href="https://xtrizer.github.io/FakayaaTunes/">
-    <img src="https://img.shields.io/badge/WEBSITE-VISIT-E6C7C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-</p>
 <!-- ======================================================================= -->
 <!-- APP LOGO: Replace the src path below with your logo (e.g. assets/logo.png) -->
 <!-- ======================================================================= -->
