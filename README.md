@@ -64,7 +64,7 @@ Built from the ground up with **Jetpack Compose** and **AndroidX Media3**, Fakay
 
 No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-party trackers. All favorites, listening history, and preferences stay locally on your device, and the entire codebase is open-source under the **GNU General Public License v3.0**.
 
-> ⚠️ **Public Beta Notice (`Beta 1`):** This is the first public beta release of FakayaaTunes. Active development is ongoing; please report any bugs or share suggestions in the [Issues](../../issues) section.
+> ⚠️ **Public Beta Notice (`Beta 1`):** This is the first public beta release of FakayaaTunes. Active development is ongoing; please report any bugs or share suggestions in the [Issues](https://www.google.com/search?q=..%2F..%2Fissues) section.
 
 ---
 
@@ -86,11 +86,31 @@ No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-p
       <td width="33%" align="center"><img src="assets/screenshots/jpg5.jpg" alt="Screen 5" width="100%" style="border-radius: 16px;" /></td>
       <td width="33%" align="center"><img src="assets/screenshots/jpg6.jpg" alt="Screen 6" width="100%" style="border-radius: 16px;" /></td>
     </tr>
+    <tr>
+      <td width="33%" align="center"><img src="assets/screenshots/jpg7.jpg" alt="Screen 7" width="100%" style="border-radius: 16px;" /></td>
+      <td width="33%" align="center"><img src="assets/screenshots/jpg8.jpg" alt="Screen 8" width="100%" style="border-radius: 16px;" /></td>
+      <td width="33%" align="center"><img src="assets/screenshots/jpg9.jpg" alt="Screen 9" width="100%" style="border-radius: 16px;" /></td>
+    </tr>
   </table>
 </div>
+
+---
+
+<div align="center">
+  <img src="assets/FakayaaTunes_Mascot_Animation.gif" alt="FakayaaTunes Animated Mascot" width="280" style="border-radius: 20px;" />
+</div>
+
 ---
 
 ## ✨ Key Features
+
+### 🚀 What's New in v3.0
+* ⚡ **Faster streaming:** Songs now start playing much faster, especially on slow Wi-Fi and mobile connections.
+* 🎨 **Improved Splash animation:** Refreshed the launch screen mascot animation so it displays cleanly on all screen sizes.
+* 📡 **Interactive Radar reactions:** The mascot inside Radar now reacts live while identifying songs — celebrating when a track is found and reacting when a match isn't found.
+* 🔋 **Smoother performance:** Reduced background battery and CPU usage for a lighter, smoother experience.
+* 🎧 **Cleaner audio transitions:** Improved crossfade transitions and caching so playback stays uninterrupted.
+* 🐛 **Bug fixes:** Fixed several playback, UI, and stability issues reported since v2.0.
 
 ### 🎛️ Hybrid Playback Engine, Hi-Res FLAC & AudioFX
 * **Dual-Engine & Lossless Routing:** Seamlessly routes local audio files, **Hi-Res FLAC** streams, SoundCloud streams, and Audius tracks through **AndroidX Media3 (`ExoPlayer`)** with chunked streaming and automatic network stall recovery, while routing YouTube Music tracks through an optimized, pre-warmed Chromium audio engine.
@@ -204,7 +224,7 @@ cd Fakayaa-Tunes/FakayaaTunes
 **FakayaaTunes** is free and open-source software licensed under the **GNU General Public License v3.0 (GPLv3)**.
 You may freely copy, modify, and distribute the source code provided that you retain copyright notices and distribute derivative works under the same GPLv3 license.
 
-See the [LICENSE](LICENSE) file for full details.
+See the [LICENSE](https://www.google.com/search?q=LICENSE) file for full details.
 
 ### Disclaimer
 
