@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="assets/logo.gif" alt="FakayaaTunes logo" width="280" />
+  <img src="<img width="546" height="368" alt="logo" src="https://github.com/user-attachments/assets/7b0772a8-e861-4c51-882f-b8eceae24837" />
+" alt="FakayaaTunes logo" width="280" />
 </p>
 
 <div align="center">
