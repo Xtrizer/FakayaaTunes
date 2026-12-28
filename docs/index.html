@@ -3,180 +3,113 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FakayaaTunes showcase</title>
-<meta name="claude:search" content="Showcase website for FakayaaTunes, an open-source Android music player. It has theme switching, a wide live player with lyrics and queue panels, app screenshots, questions and answers, a floating mini player and a download link. Dark blurred glass look.">
+<title>FakayaaTunes — Your music, behind glass.</title>
+<meta name="description" content="An open-source Android music player bringing your offline library together with YouTube Music, SoundCloud, and Audius. No subscriptions, no ads, no trackers.">
 <link rel="icon" href="happy.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
 .fa-github{margin-right:9px;font-size:1.15em;vertical-align:-1px}
-:root{color-scheme:dark;--ink:#fff;--mut:#ffffffa6;--base:#0d0a09;--accent:#e6c7c2;--t1:#6a463d;--t2:#3a2a35;--glass:#ffffff10;--line:#ffffff24}
+:root{color-scheme:dark;--ink:#fff;--mut:#ffffffa6;--base:#0d0a09;--accent:#e6c7c2;--cream:#f1fac0;--plum:#1f1a21;--t1:#6a463d;--t2:#3a2a35;--glass:#ffffff10;--line:#ffffff24}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{background:var(--base);color:var(--ink);font:400 16px/1.65 Roboto,system-ui,sans-serif;overflow-x:hidden;padding-bottom:110px}
+body{background:var(--base);color:var(--ink);font:400 16px/1.65 Roboto,system-ui,sans-serif;overflow-x:hidden;padding-bottom:60px}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,label:focus-within{outline:2px solid var(--accent);outline-offset:3px}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 [hidden]{display:none!important}img{max-width:100%}
-</style>
-</head>
-<body>
-<style>
-.bg{position:fixed;inset:0;z-index:-2;overflow:hidden;background:var(--base);transition:background .4s}
-.bg{background:radial-gradient(75vmax 75vmax at 8% 0,var(--t1),transparent 70%),radial-gradient(75vmax 75vmax at 100% 100%,var(--t2),transparent 70%),var(--base)}
-body[data-look=dark]{--base:#131416}body[data-look=amoled]{--base:#000}body[data-look=solid]{--base:#2a1f1d}
+
+.bg{position:fixed;inset:0;z-index:-2;overflow:hidden;background:radial-gradient(75vmax 75vmax at 8% 0,var(--t1),transparent 70%),radial-gradient(75vmax 75vmax at 100% 100%,var(--t2),transparent 70%),var(--base);transition:background .4s}
+body[data-look=dark]{--base:#131416;--plum:#181818}
+body[data-look=amoled]{--base:#000;--plum:#000}
+body[data-look=solid]{--base:#2a1f1d;--plum:#2a1f1d}
 body[data-look=dark] .bg,body[data-look=amoled] .bg,body[data-look=solid] .bg{background:var(--base)}
+
 .wrap{width:min(1120px,100% - 32px);margin-inline:auto}
 .glass{background:var(--glass);border:1px solid var(--line);box-shadow:inset 0 1px 0 #ffffff1c}
-nav.glass,.mini.glass{background:#2a1f1ee6}
+nav.glass{background:#231b1ae8;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
 nav{position:sticky;top:12px;z-index:9;margin-top:12px;display:flex;align-items:center;gap:22px;padding:9px 10px 9px 18px;border-radius:99px}
 nav img{height:30px}
-nav strong{margin-right:auto;font:700 17px Poppins,sans-serif}
-nav a{font-size:14px;color:var(--mut)}
-.btn{display:inline-block;padding:12px 28px;border-radius:99px;background:var(--accent);color:#1a1210!important;font-weight:700}
+nav strong{margin-right:auto;font:700 17px Poppins,sans-serif;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav a{font-size:14px;color:var(--mut);transition:color .2s}
+nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 28px;border-radius:99px;background:var(--accent);color:#1a1210!important;font-weight:700;transition:transform .15s,opacity .15s}
+.btn:hover{opacity:.92;transform:translateY(-1px)}
 nav .btn{padding:6px 18px}
-.ghost{display:inline-block;padding:12px 26px;border-radius:99px}
-nav strong{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ghost{display:inline-flex;align-items:center;justify-content:center;padding:12px 26px;border-radius:99px;transition:background .15s}
+.ghost:hover{background:#ffffff1c}
 @media(max-width:760px){nav a:not(.btn){display:none}nav{gap:10px;padding:8px 8px 8px 14px}nav strong{font-size:15px}nav img{height:24px}nav .btn{padding:5px 14px;flex:none}}
-</style>
-<div class="bg" aria-hidden="true"></div>
-<nav class="wrap glass"><img src="happy.png" alt=""><strong>FakayaaTunes</strong><a href="#player">Player</a><a href="#features">Features</a><a href="#screens">Screens</a><a href="#faq">FAQ</a><a href="https://github.com/Xtrizer/FakayaaTunes">GitHub</a><a class="btn" href="https://github.com/Xtrizer/FakayaaTunes/releases">Download</a></nav>
 
-<style>
-.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:64px 0 72px}
-.tag{color:var(--accent);font-size:13px;font-weight:500;margin-bottom:14px}
+/* Hero */
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:64px 0 64px}
+.tag{color:var(--accent);font-size:13px;font-weight:500;margin-bottom:14px;letter-spacing:.02em}
 h1{font:700 clamp(38px,6vw,74px)/1.12 Poppins,sans-serif;letter-spacing:-.02em;text-wrap:balance}
 .lead{color:var(--mut);max-width:48ch;margin:22px 0 28px;font-size:18px}
 .acts{display:flex;gap:12px;flex-wrap:wrap}
-.looks{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:30px;padding-top:22px;border-top:1px solid var(--line);font-size:13px}
-.looks button{padding:6px 16px;border-radius:99px}
+.dl-note{margin-top:12px;font-size:12.5px;color:#ffffff80}
+.looks{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:26px;padding-top:22px;border-top:1px solid var(--line);font-size:13px}
+.looks button{padding:6px 16px;border-radius:99px;transition:background .2s,color .2s}
 .looks button[aria-pressed=true]{background:var(--accent);color:#1a1210;font-weight:700}
 img.gif{width:100%;height:auto;max-width:440px;justify-self:center;overflow:visible}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding:36px 0 44px;gap:20px}.gif{order:-1;max-width:280px}.looks{display:grid;grid-template-columns:repeat(4,1fr)}.looks button{padding:7px 2px}}
 
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding:36px 0 48px;gap:20px}.gif{order:-1;max-width:280px}.looks{display:grid;grid-template-columns:repeat(4,1fr)}.looks button{padding:7px 2px}}
-</style>
-<header class="wrap hero">
-<div>
-<div class="tag">Android 8.0+ · Open source · GPLv3</div>
-<h1>Your music, behind glass.</h1>
-<p class="lead">An open-source Android player that brings your offline library together with YouTube Music, SoundCloud and Audius. No subscriptions, no ads, no trackers.</p>
-<div class="acts"><a class="btn" href="https://github.com/Xtrizer/FakayaaTunes/releases"><i class="fa-brands fa-github" aria-hidden="true"></i>Get the APK</a><a class="ghost glass" href="https://github.com/Xtrizer/FakayaaTunes"><i class="fa-brands fa-github" aria-hidden="true"></i>View source</a></div>
-<div class="looks"><button class="glass" data-l="cover" aria-pressed="true">Cover</button><button class="glass" data-l="dark" aria-pressed="false">Dark</button><button class="glass" data-l="amoled" aria-pressed="false">AMOLED</button><button class="glass" data-l="solid" aria-pressed="false">Solid</button></div>
-</div>
-<img class="gif" src="mascot.webp" width="546" height="368" alt="FakayaaTunes animated mascot">
-</header>
-<style>
-/* the app's own player: portrait on phones, split landscape on wide screens */
-#player{--cream:#f1fac0;--plum:#1f1a21;position:relative;background:var(--plum);border:1px solid var(--line);overflow:hidden;font-family:Roboto,sans-serif;box-shadow:0 40px 90px #0009;display:flex;flex-direction:column;border-radius:34px;width:min(430px,100% - 24px);height:clamp(660px,88svh,860px);margin-inline:auto;container-type:size}
-body[data-look=amoled] #player{--plum:#000}body[data-look=dark] #player{--plum:#181818}body[data-look=solid] #player{--plum:#2a1f1d}
-#player:fullscreen{width:100%;height:100%;max-width:none;border-radius:0}
-.cover{position:absolute;inset:0 0 auto 0;height:56%;background:radial-gradient(circle at 50% 42%,#8d8d96,#3b3a44 34%,#131217 66%,var(--plum));background-size:cover;background-position:center;-webkit-mask-image:linear-gradient(#000 68%,transparent);mask-image:linear-gradient(#000 68%,transparent);cursor:pointer}
-.cover img{position:absolute;left:50%;top:44%;translate:-50% -50%;width:52%;max-width:300px}
-.cover.has img{display:none}
-.bar{position:relative;z-index:3;display:flex;align-items:center;gap:8px;padding:14px}
-.rnd{width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;background:#0004;border:1px solid #ffffff3d;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.np{flex:1;min-width:0;text-align:center;line-height:1.3}.np small{display:block;color:var(--mut)}.np b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.low{position:relative;z-index:2;margin-top:auto;padding:0 24px 10px}
-.meta{display:flex;align-items:center;gap:14px}.meta>div{flex:1;min-width:0}
-.meta h2{font-size:25px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.meta span{color:var(--mut)}
-svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-#like.on svg{fill:var(--cream);stroke:var(--cream)}
-.chip{display:block;width:max-content;margin:10px auto 6px;font-size:11px;font-weight:700;padding:2px 14px;border-radius:99px;background:#ffffff1c}
-.seek{appearance:none;width:100%;height:44px;background:transparent;display:block}
-.seek::-webkit-slider-runnable-track{height:16px;border-radius:8px;background:radial-gradient(circle at calc(100% - 8px),var(--cream) 0 3px,transparent 3.5px),linear-gradient(90deg,var(--cream) var(--p,0%),#ffffff33 var(--p,0%))}
-.seek::-webkit-slider-thumb{appearance:none;width:5px;height:42px;margin-top:-13px;border-radius:4px;background:var(--cream);box-shadow:0 0 0 4px var(--plum)}
-.seek::-moz-range-track{height:16px;border-radius:8px;background:#ffffff33}.seek::-moz-range-progress{height:16px;border-radius:8px;background:var(--cream)}
-.seek::-moz-range-thumb{width:5px;height:42px;border:0;border-radius:4px;background:var(--cream)}
-.times{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums}
-.ctl{display:flex;align-items:center;justify-content:space-between;margin:10px 0 4px}
-.ctl>button{opacity:.6;padding:6px}.ctl>button.on{opacity:1;color:var(--cream)}
-.pill{display:flex;align-items:center;gap:18px;padding:10px 20px;border-radius:99px;border:1px solid #ffffff3d;background:linear-gradient(120deg,#ffffff1f,#ffffff08)}
-.pill svg,.mini svg,.play svg{fill:currentColor}
-.play{width:68px;height:68px;border-radius:50%;background:var(--cream,#f1fac0);color:#14140c;display:grid;place-items:center;flex:none}
-.play svg{width:30px;height:30px;stroke-width:3}
-.handle{display:block;margin:4px auto 0;padding:4px 30px;font-size:11px;color:var(--mut)}
-.handle::before{content:"";display:block;width:44px;height:5px;border-radius:5px;background:#ffffff55;margin:0 auto 2px}
-.sheet{position:absolute;inset:0;z-index:5;background:#0b0a0cf2;backdrop-filter:blur(30px);-webkit-backdrop-filter:blur(30px);display:flex;flex-direction:column;padding:14px 20px}
-.shead{display:flex;align-items:center;gap:14px;padding:10px 16px;border-radius:99px;background:#ffffff14}
-.shead img{width:48px}.shead div{flex:1;min-width:0;line-height:1.3}.shead b,.shead small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.shead small{color:var(--mut)}
-.scroll{position:relative;flex:1;min-height:0;overflow:auto;scrollbar-width:none;padding:20px 4px 90px}
-.scroll button{display:block;text-align:left;font-size:clamp(22px,3vw,34px);font-weight:700;line-height:1.35;padding:13px 0;color:#ffffff66}
-.scroll button.now{color:#fff}
-.tools{display:flex;align-items:center;gap:10px;font-size:11px;color:var(--mut);margin:6px 0}
-.sheet .mctl{display:flex;justify-content:center;align-items:center;gap:40px}
-.sheet .play{width:58px;height:58px}
-#que{list-style:none;padding:16px 0 0;flex:1;overflow:auto}
-#que button{width:100%;text-align:left;padding:14px 16px;border-radius:18px;margin-bottom:8px}
-#que button.now{background:#ffffff17}
-.menu{position:absolute;right:14px;top:66px;z-index:6;border-radius:20px;padding:8px;background:#2b2630f5;border:1px solid var(--line);display:grid;min-width:220px}
-.menu label,.menu button{padding:10px 14px;border-radius:12px;font-size:14px;text-align:left;cursor:pointer}
-.menu label:hover,.menu button:hover{background:#ffffff14}
-input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
-.under{width:min(430px,100% - 24px);margin:14px auto 0;text-align:center;font-size:13px;color:var(--mut)}
-#spwrap{margin-top:8px;border-radius:12px;overflow:hidden}
-@media(min-width:861px){
- #player{display:block;width:min(1180px,100% - 32px);height:auto;aspect-ratio:2400/1100;border-radius:30px}
- .cover{inset:0 auto 0 0;width:43%;height:100%;-webkit-mask-image:linear-gradient(90deg,#000 76%,transparent);mask-image:linear-gradient(90deg,#000 76%,transparent)}
- .cover img{top:30%;width:44%}
- .np{position:absolute;left:25%;right:25%;top:16px}.bar .push{margin-left:auto}
- .low{position:absolute;left:0;bottom:8px;width:41%;padding:0 30px;text-shadow:0 1px 8px #000}
- .low .meta,.low .chip,.handle{display:none}
- .sheet.lyrics{display:flex!important;left:45%;top:76px;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0 26px 14px 0;z-index:2}
- .lyrics .mctl,.lyrics .seek,.lyrics .times,.lyrics .close{display:none}
- .lyrics .scroll{-webkit-mask-image:linear-gradient(transparent,#000 10%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 10%,#000 80%,transparent)}
- .sheet.queue{left:45%;top:76px;border-radius:24px 0 0 0;z-index:4}
-}
-</style>
-<section id="player" aria-label="Live player">
-<div class="cover" id="cover" title="Choose a cover image"><img src="happy.png" alt=""></div>
-<div class="bar">
-<button class="rnd" id="openLyr" aria-label="Open lyrics"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
-<div class="np"><small>Now playing</small><b>FakayaaTunes</b></div>
-<button class="rnd push" id="full" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM12 12h6v4h-6z"/></svg></button>
-<label class="rnd" aria-label="Play from this device"><svg viewBox="0 0 24 24"><path d="M7 3h10v18H7zM11 18h2"/></svg><input class="songs" type="file" accept="audio/*" multiple></label>
-<button class="rnd" id="more" aria-label="More options"><svg viewBox="0 0 24 24"><path d="M12 5h.01M12 12h.01M12 19h.01" stroke-width="3"/></svg></button>
-</div>
-<div class="menu" id="menu" hidden><label>Add songs<input class="songs" type="file" accept="audio/*" multiple></label><label>Load lyrics file (.lrc)<input id="lrc" type="file" accept=".lrc,.txt"></label><label>Change cover<input id="pic" type="file" accept="image/*"></label><button id="openQue">Up next</button></div>
-<div class="low">
-<div class="meta"><div><h2 class="t">Teeth</h2><span class="a">5 Seconds of Summer</span></div>
-<button id="like" aria-label="Like" aria-pressed="false"><svg viewBox="0 0 24 24" style="width:28px;height:28px"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg></button>
-<button class="queBtn" aria-label="Up next"><svg viewBox="0 0 24 24" style="width:28px;height:28px"><path d="M4 6h12M4 11h12M4 16h7M19 9v9m0-9 3 1M19 18a2 2 0 1 1-4 0 2 2 0 0 1 4 0"/></svg></button></div>
-<span class="chip" id="chip">AAC · 44.1 kHz</span>
-<input class="seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
-<div class="times"><span class="cur">0:00</span><span class="dur">3:35</span></div>
-<div class="ctl">
-<button id="shuf" aria-label="Shuffle" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 20 20 4M15 4h5v5M4 4l5 5M15 15l5 5m0-5v5h-5"/></svg></button>
-<div class="pill"><button class="prev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M6 5v14M18 6l-8 6 8 6z"/></svg></button><button class="play" aria-label="Play"><svg viewBox="0 0 24 24"><path class="ico" d="M8 5l11 7-11 7z"/></svg></button><button class="next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M18 5v14M6 6l8 6-8 6z"/></svg></button></div>
-<button id="rep" aria-label="Repeat" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M17 3l4 4-4 4M3 11V9a2 2 0 0 1 2-2h16M7 21l-4-4 4-4m14 0v2a2 2 0 0 1-2 2H3"/></svg></button>
-</div>
-<button class="handle" id="handle">Lyrics</button>
-</div>
-<div class="sheet lyrics" id="lyr" hidden>
-<div class="shead"><img src="happy.png" alt=""><div><b class="t">Teeth</b><small class="a">5 Seconds of Summer</small></div><button class="close" aria-label="Close lyrics"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button></div>
-<div class="scroll" id="lines"></div>
-<div class="tools"><span id="lnote">Sample lines, not the song's words. Load your .lrc file from the menu.</span></div>
-<input class="seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
-<div class="times"><span class="cur">0:00</span><span class="dur">3:35</span></div>
-<div class="mctl"><button class="prev" aria-label="Previous"><svg viewBox="0 0 24 24" style="fill:currentColor"><path d="M6 5v14M18 6l-8 6 8 6z"/></svg></button><button class="play" aria-label="Play"><svg viewBox="0 0 24 24"><path class="ico" d="M8 5l11 7-11 7z"/></svg></button><button class="next" aria-label="Next"><svg viewBox="0 0 24 24" style="fill:currentColor"><path d="M18 5v14M6 6l8 6-8 6z"/></svg></button></div>
-</div>
-<div class="sheet queue" id="queue" hidden><div class="shead"><div><b>Up next</b></div><button class="close" aria-label="Close queue"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button></div><ul id="que"></ul></div>
-</section>
-<div class="under"><div id="status" role="status">Loading the official video…</div><div id="spwrap"></div></div>
-<style>
-.block{padding-top:96px}
+/* Interactive Releases Timeline Slider (styled like FakayaaTunes Player Seekbar) */
+.block{padding-top:88px}
 .block h2{font:700 clamp(27px,3.8vw,44px)/1.22 Poppins,sans-serif;text-wrap:balance}
 .sub{color:var(--mut);max-width:62ch;margin-top:8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:28px}
-.card{border-radius:26px;padding:22px}
+
+.rel-shell{margin-top:28px;border-radius:34px;padding:30px;background:var(--plum);border:1px solid var(--line);box-shadow:0 36px 80px #0008,inset 0 1px 0 #ffffff1c;transition:background .4s}
+@media(max-width:640px){.rel-shell{padding:22px 18px;border-radius:26px}}
+
+.rel-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.rel-ver-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.rel-ver{font:700 clamp(28px,4vw,42px)/1.1 Poppins,sans-serif;color:#fff;letter-spacing:-.02em;transition:opacity .2s,transform .2s}
+.rel-badge{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:99px;background:var(--cream);color:#14140c}
+.rel-badge.old{background:#ffffff1a;color:var(--mut)}
+.rel-date{font-size:13px;color:var(--mut)}
+.rel-meta{font-size:12.5px;color:#ffffff8a;display:flex;align-items:center;gap:12px}
+
+.rel-card{margin-top:18px;border-radius:24px;padding:22px 24px;background:#ffffff0b;border:1px solid #ffffff1c;min-height:210px;transition:opacity .25s ease,transform .25s ease}
+.rel-card.swap{opacity:0;transform:translateY(8px)}
+.rel-card h3{font-size:17px;font-weight:700;color:var(--accent);margin-bottom:12px}
+.rel-list{list-style:none;padding:0;display:grid;gap:10px}
+.rel-list li{display:flex;align-items:flex-start;gap:10px;font-size:15px;color:#ffffffde;line-height:1.5}
+.rel-dot{width:7px;height:7px;border-radius:50%;background:var(--cream);margin-top:8px;flex:none;box-shadow:0 0 10px var(--cream)}
+.rel-actions{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.rel-actions .btn{padding:9px 22px;font-size:14px}
+.rel-actions .ghost{padding:9px 20px;font-size:14px}
+
+/* Exact FakayaaTunes Player-style 3-stop Slider */
+.rel-slider-wrap{margin-top:18px;padding-bottom:18px;border-bottom:1px solid #ffffff18}
+.rel-seek{appearance:none;width:100%;height:46px;background:transparent;display:block;cursor:pointer;position:relative;z-index:2}
+.rel-seek::-webkit-slider-runnable-track{height:16px;border-radius:8px;background:radial-gradient(circle at calc(100% - 8px),var(--cream) 0 3px,transparent 3.5px),linear-gradient(90deg,var(--cream) var(--p,100%),#ffffff2e var(--p,100%))}
+.rel-seek::-webkit-slider-thumb{appearance:none;width:6px;height:44px;margin-top:-14px;border-radius:4px;background:var(--cream);box-shadow:0 0 0 5px var(--plum),0 0 16px #f1fac055;transition:transform .12s}
+.rel-seek:active::-webkit-slider-thumb{transform:scale(1.08)}
+.rel-seek::-moz-range-track{height:16px;border-radius:8px;background:#ffffff2e}
+.rel-seek::-moz-range-progress{height:16px;border-radius:8px;background:var(--cream)}
+.rel-seek::-moz-range-thumb{width:6px;height:44px;border:0;border-radius:4px;background:var(--cream);box-shadow:0 0 0 5px var(--plum)}
+
+.rel-stops{display:grid;grid-template-columns:repeat(3,1fr);margin-top:4px}
+.rel-stops button{display:flex;flex-direction:column;gap:2px;padding:8px 4px;color:var(--mut);transition:color .2s}
+.rel-stops button:nth-child(1){align-items:flex-start;text-align:left}
+.rel-stops button:nth-child(2){align-items:center;text-align:center}
+.rel-stops button:nth-child(3){align-items:flex-end;text-align:right}
+.rel-stops button b{font:700 14px Poppins,sans-serif}
+.rel-stops button small{font-size:11.5px;opacity:.72}
+.rel-stops button[aria-pressed=true]{color:var(--cream)}
+.rel-source{margin-top:10px;text-align:center;font-size:12px;color:#ffffff70}
+
+/* Features balanced grid */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px;align-items:stretch}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{border-radius:26px;padding:22px;display:flex;flex-direction:column}
 .card h3{color:var(--accent);font-size:18px}
-.card ul{margin-top:10px;padding-left:18px;color:var(--mut);font-size:14px}
-.card li{margin-bottom:6px}.card p{color:var(--mut);font-size:14px;margin-top:6px}
-</style>
-<section class="block wrap" id="features"><h2>Everything in the app</h2><p class="sub">Built in Kotlin with Jetpack Compose and Media3. Favorites, history and settings stay on your device.</p><div class="grid"><div class="card glass"><h3>Playback</h3><ul><li>Local files, Hi-Res FLAC, SoundCloud and Audius through Media3</li><li>Gapless playback and crossfade</li><li>Speed and pitch controls, sleep timer</li><li>Smart stream cache and next-track prefetch</li></ul></div><div class="card glass"><h3>Sound</h3><ul><li>Multi-band equalizer with presets</li><li>Bass boost and surround virtualizer</li><li>Loudness normalization</li></ul></div><div class="card glass"><h3>Discover</h3><ul><li>Song Radar identifies what is playing around you</li><li>Voice search</li><li>Your Mix, Trending, Artists, New releases, Moods</li><li>Import Spotify and YouTube playlists</li></ul></div><div class="card glass"><h3>Lyrics</h3><ul><li>Synced LRC and TTML lyrics</li><li>Share a line as a styled lyric card</li></ul></div><div class="card glass"><h3>Library</h3><ul><li>Vinyl disc carousel</li><li>Custom playlists and download folder</li><li>Tag and album art editor</li><li>Listening recap, Last.fm, JSON backup</li></ul></div><div class="card glass"><h3>Share</h3><ul><li>Community Wall over Nostr relays</li><li>Nearby Drop over Bluetooth or Wi-Fi</li></ul></div><div class="card glass"><h3>Look</h3><ul><li>Cover, Dark, AMOLED and Solid themes</li><li>Flat, Soft and Frosted glass</li><li>4 seekbar styles, 5 app icons</li><li>Landscape layout and 120Hz</li></ul></div><div class="card glass"><h3>Everywhere</h3><ul><li>Android Auto</li><li>Home screen widget</li><li>Google Assistant "Play ..."</li><li>Headset and lock screen controls</li></ul></div></div></section>
-<section class="block wrap" id="new"><h2>New in v3.0</h2><div class="grid"><div class="card glass"><h3>Faster streaming</h3><p>Songs start sooner, especially on slow connections.</p></div><div class="card glass"><h3>New splash animation</h3><p>The launch mascot fits every screen size.</p></div><div class="card glass"><h3>Radar reactions</h3><p>The mascot reacts while a song is being identified.</p></div><div class="card glass"><h3>Smoother performance</h3><p>Less background battery and CPU use.</p></div><div class="card glass"><h3>Cleaner transitions</h3><p>Better crossfade and caching.</p></div><div class="card glass"><h3>Bug fixes</h3><p>Playback, UI and stability fixes since v2.0.</p></div></div></section>
-<style>
+.card ul{margin-top:10px;padding-left:18px;color:var(--mut);font-size:14px;flex:1}
+.card li{margin-bottom:6px}
+
+/* Screenshots */
 .shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
 .shots figure{border-radius:30px;padding:10px}
 .shots figure:nth-child(even){transform:translateY(34px)}
@@ -184,19 +117,8 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
 .shots figcaption{padding:12px 6px 6px;font-size:13px;color:var(--mut)}
 .shots b{display:block;color:var(--ink);font-size:15px}
 @media(max-width:860px){.shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.shots figure{padding:7px;border-radius:22px}.shots figure:nth-child(even){transform:none}.shots img{border-radius:16px}}
-</style>
-<section class="block wrap" id="screens">
-<h2>FakayaaTunes on your phone</h2>
-<p class="sub">Real screens from the app.</p>
-<div class="shots">
-<figure class="glass"><img src="home.jpg" alt="Home screen with recently played, your mix and trending songs"><figcaption><b>Home</b>Recently played, your mix and what is trending.</figcaption></figure>
-<figure class="glass"><img src="player.jpg" alt="Now playing screen with large cover and glass controls"><figcaption><b>Now playing</b>Big cover, glass controls and picture in picture.</figcaption></figure>
-<figure class="glass"><img src="lyrics.jpg" alt="Synced lyrics screen, words blurred"><figcaption><b>Synced lyrics</b>The current line stays bright, with a translate button.</figcaption></figure>
-<figure class="glass"><img src="library.jpg" alt="Library screen with vinyl disc carousel"><figcaption><b>Vinyl library</b>Flip through your songs as records.</figcaption></figure>
-</div>
-</section>
 
-<style>
+/* FAQ, Download CTA & Footer */
 .faq{display:grid;grid-template-columns:1fr 1.6fr;gap:36px;align-items:start}
 .faq img{width:130px;transform:rotate(-6deg)}
 details{border-radius:22px;padding:0 20px;margin-bottom:10px}
@@ -207,154 +129,361 @@ details p{color:var(--mut);padding-bottom:16px;font-size:15px}
 .get{display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between;padding:42px;border-radius:40px}
 .get>div{flex:1 1 300px}
 .get img{width:170px;margin-inline:auto}
-footer{padding-top:40px;font-size:12px;color:var(--mut)}
+footer{margin-top:56px;padding:24px 0 8px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;font-size:13px;color:var(--mut)}
+footer .flinks{display:flex;flex-wrap:wrap;gap:18px}
+footer a:hover{color:#fff}
 </style>
-<section class="block wrap faq" id="faq">
-<div><img src="wink.png" alt=""><h2>Good to know</h2><p class="sub">Short answers before you install.</p></div>
-<div>
-<details class="glass" open><summary>Which phones does it run on?</summary><p>Any phone with Android 8.0 or newer.</p></details>
-<details class="glass"><summary>Where does the music come from?</summary><p>YouTube Music, SoundCloud, Audius and the audio files on your phone.</p></details>
-<details class="glass"><summary>Does it collect data?</summary><p>The project states it has no telemetry, crash reporters or third-party trackers. Favorites and history stay on your device.</p></details>
-<details class="glass"><summary>Can I build it myself?</summary><p>Yes. With JDK 17 and Android SDK 34 or newer, run ./gradlew assembleRelease in the FakayaaTunes folder.</p></details>
-<details class="glass"><summary>Why does Android warn me during install?</summary><p>The APK comes from GitHub and not from an app store, so Android asks you to allow installs from your browser.</p></details>
-<details class="glass"><summary>Is it an official app of those services?</summary><p>No. FakayaaTunes is an independent project and is not affiliated with or endorsed by Google, YouTube, SoundCloud or Audius.</p></details>
-</div>
-</section>
-<section class="block wrap" id="download">
-<div class="get glass"><div><h2>Get FakayaaTunes from GitHub</h2><p class="sub">Download the APK from the releases page, or read the code yourself.</p><div class="acts" style="margin-top:22px"><a class="btn" href="https://github.com/Xtrizer/FakayaaTunes/releases">Download APK</a><a class="ghost glass" href="https://github.com/Xtrizer/FakayaaTunes">Source code</a></div></div><img src="happy.png" alt=""></div>
-</section>
-<footer class="wrap">FakayaaTunes · GPLv3 · Music belongs to its owners.</footer>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<nav class="wrap glass">
+  <img src="happy.png" alt="FakayaaTunes icon">
+  <strong>FakayaaTunes</strong>
+  <a href="#updates">Updates</a>
+  <a href="#features">Features</a>
+  <a href="#screens">Screens</a>
+  <a href="#faq">FAQ</a>
+  <a href="https://github.com/Xtrizer/FakayaaTunes">GitHub</a>
+  <a class="btn" href="https://github.com/Xtrizer/FakayaaTunes/releases/latest">Download</a>
+</nav>
 
-<style>
-.mini .face{width:44px}
-.mini{position:fixed;left:50%;bottom:14px;z-index:10;width:min(440px,100% - 24px);translate:-50% 0;display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:30px;transition:transform .35s,visibility .35s}
-.mini.off{transform:translateY(160%);visibility:hidden}
-.mini .face{width:44px}
-.mini div{flex:1;min-width:0;line-height:1.3}
-.mini b,.mini small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mini small{color:var(--mut)}
-.mini .play{width:46px;height:46px}.mini .play svg{width:22px;height:22px}
-#bar{position:absolute;left:24px;bottom:4px;height:3px;border-radius:3px;background:var(--accent);width:0;max-width:calc(100% - 48px)}
-</style>
-<div class="mini glass off" id="mini"><img class="face" src="happy.png" alt=""><div><b class="t">Teeth</b><small class="a">5 Seconds of Summer</small></div><button class="play" aria-label="Play"><svg viewBox="0 0 24 24"><path class="ico" d="M8 5l11 7-11 7z"/></svg></button><button class="next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M18 5v14M6 6l8 6-8 6z"/></svg></button><a href="#player" aria-label="Go to the player"><svg viewBox="0 0 24 24" style="fill:none"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a><i id="bar"></i></div>
+<header class="wrap hero">
+  <div>
+    <div class="tag">Android 8.0+ · Open source · GPLv3</div>
+    <h1>Your music, behind glass.</h1>
+    <p class="lead">An open-source Android player that brings your offline library together with YouTube Music, SoundCloud and Audius. No subscriptions, no ads, no trackers.</p>
+    <div class="acts">
+      <a class="btn" href="https://github.com/Xtrizer/FakayaaTunes/releases/latest"><i class="fa-brands fa-github" aria-hidden="true"></i>Download latest APK</a>
+      <a class="ghost glass" href="https://github.com/Xtrizer/FakayaaTunes"><i class="fa-brands fa-github" aria-hidden="true"></i>View source</a>
+    </div>
+    <p class="dl-note">Direct from GitHub Releases · Free forever · No sign-in required</p>
+    <div class="looks" aria-label="Theme preview">
+      <button class="glass" data-l="cover" aria-pressed="true">Cover</button>
+      <button class="glass" data-l="dark" aria-pressed="false">Dark</button>
+      <button class="glass" data-l="amoled" aria-pressed="false">AMOLED</button>
+      <button class="glass" data-l="solid" aria-pressed="false">Solid</button>
+    </div>
+  </div>
+  <img class="gif" src="mascot.webp" width="546" height="368" alt="FakayaaTunes animated mascot">
+</header>
+
+<!-- Interactive 3-Release Timeline Slider (reads directly from GitHub Releases, formatted cleanly like Google Play) -->
+<section class="block wrap" id="updates" aria-label="Latest releases">
+  <h2>Release Timeline</h2>
+  <p class="sub">Slide through the last 3 releases — pulled live from GitHub and summarized cleanly.</p>
+
+  <div class="rel-shell">
+    <div class="rel-top">
+      <div class="rel-ver-row">
+        <div class="rel-ver" id="relVer">Loading...</div>
+        <span class="rel-badge" id="relBadge">Latest</span>
+      </div>
+      <div class="rel-meta">
+        <span class="rel-date" id="relDate">Fetching from GitHub...</span>
+      </div>
+    </div>
+
+    <div class="rel-slider-wrap">
+      <input id="relSlider" class="rel-seek" type="range" min="0" max="200" value="200" step="1" aria-label="Select between the latest 3 releases">
+      <div class="rel-stops" id="relStops">
+        <button type="button" data-idx="0" aria-pressed="false"><b>—</b><small>Earlier</small></button>
+        <button type="button" data-idx="1" aria-pressed="false"><b>—</b><small>Previous</small></button>
+        <button type="button" data-idx="2" aria-pressed="true"><b>—</b><small>Latest</small></button>
+      </div>
+      <div class="rel-source" id="relSource">Synced live from github.com/Xtrizer/FakayaaTunes/releases</div>
+    </div>
+
+    <div class="rel-card" id="relCard">
+      <h3 id="relHeading">What's New</h3>
+      <ul class="rel-list" id="relList">
+        <li><span class="rel-dot"></span><span>Loading latest release highlights...</span></li>
+      </ul>
+      <div class="rel-actions">
+        <a class="btn" id="relDownload" href="https://github.com/Xtrizer/FakayaaTunes/releases/latest">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>Download this release
+        </a>
+        <a class="ghost glass" id="relLink" href="https://github.com/Xtrizer/FakayaaTunes/releases">View on GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block wrap" id="features">
+  <h2>Everything in the app</h2>
+  <p class="sub">Built in Kotlin with Jetpack Compose and Media3. Favorites, history and settings stay on your device.</p>
+  <div class="grid">
+    <div class="card glass"><h3>Playback</h3><ul><li>Local files, Hi-Res FLAC, SoundCloud and Audius through Media3</li><li>Gapless playback and crossfade</li><li>Speed and pitch controls, sleep timer</li><li>Smart stream cache and next-track prefetch</li></ul></div>
+    <div class="card glass"><h3>Sound</h3><ul><li>Multi-band equalizer with presets</li><li>Bass boost and surround virtualizer</li><li>Loudness normalization</li><li>Clean audio-only playback engine</li></ul></div>
+    <div class="card glass"><h3>Discover</h3><ul><li>Song Radar identifies what is playing around you</li><li>Voice search</li><li>Your Mix, Trending, Artists, New releases, Moods</li><li>Import Spotify and YouTube playlists</li></ul></div>
+    <div class="card glass"><h3>Lyrics</h3><ul><li>Synced LRC and TTML lyrics</li><li>Word-smooth scroll and tap-to-seek</li><li>Built-in lyrics translation</li><li>Share a line as a styled lyric card</li></ul></div>
+    <div class="card glass"><h3>Library</h3><ul><li>Vinyl disc carousel</li><li>Custom playlists and download folder</li><li>Tag and album art editor</li><li>Listening recap, Last.fm, JSON backup</li></ul></div>
+    <div class="card glass"><h3>Share</h3><ul><li>Community Wall over Nostr relays</li><li>Nearby Drop over Bluetooth or Wi-Fi</li><li>Prepare and share retro cassettes</li></ul></div>
+    <div class="card glass"><h3>Look</h3><ul><li>Cover, Dark, AMOLED and Solid themes</li><li>Flat, Soft and Frosted glass</li><li>4 seekbar styles, 5 app icons</li><li>Landscape layout and 120Hz</li></ul></div>
+    <div class="card glass"><h3>Everywhere</h3><ul><li>Android Auto</li><li>Home screen widget</li><li>Google Assistant "Play ..."</li><li>Headset and lock screen controls</li></ul></div>
+  </div>
+</section>
+
+<section class="block wrap" id="screens">
+  <h2>FakayaaTunes on your phone</h2>
+  <p class="sub">Real screens from the app.</p>
+  <div class="shots">
+    <figure class="glass"><img src="home.jpg" alt="Home screen with recently played, your mix and trending songs"><figcaption><b>Home</b>Recently played, your mix and what is trending.</figcaption></figure>
+    <figure class="glass"><img src="player.jpg" alt="Now playing screen with large cover and glass controls"><figcaption><b>Now playing</b>Big cover, glass controls and picture in picture.</figcaption></figure>
+    <figure class="glass"><img src="lyrics.jpg" alt="Synced lyrics screen"><figcaption><b>Synced lyrics</b>The current line stays bright, with a translate button.</figcaption></figure>
+    <figure class="glass"><img src="library.jpg" alt="Library screen with vinyl disc carousel"><figcaption><b>Vinyl library</b>Flip through your songs as records.</figcaption></figure>
+  </div>
+</section>
+
+<section class="block wrap faq" id="faq">
+  <div><img src="wink.png" alt=""><h2>Good to know</h2><p class="sub">Short answers before you install.</p></div>
+  <div>
+    <details class="glass" open><summary>Which phones does it run on?</summary><p>Any phone with Android 8.0 or newer.</p></details>
+    <details class="glass"><summary>Where does the music come from?</summary><p>YouTube Music, SoundCloud, Audius and the audio files on your phone.</p></details>
+    <details class="glass"><summary>Does it collect data?</summary><p>No telemetry, crash reporters or third-party trackers. Favorites and history stay on your device.</p></details>
+    <details class="glass"><summary>Can I build it myself?</summary><p>Yes. With JDK 17 and Android SDK 34 or newer, run ./gradlew assembleRelease in the FakayaaTunes folder.</p></details>
+    <details class="glass"><summary>Why does Android warn me during install?</summary><p>The APK comes from GitHub and not from an app store, so Android asks you to allow installs from your browser.</p></details>
+    <details class="glass"><summary>Is it an official app of those services?</summary><p>No. FakayaaTunes is an independent project and is not affiliated with or endorsed by Google, YouTube, SoundCloud or Audius.</p></details>
+  </div>
+</section>
+
+<section class="block wrap" id="download">
+  <div class="get glass">
+    <div>
+      <h2>Get FakayaaTunes from GitHub</h2>
+      <p class="sub">Grab the latest APK directly from GitHub Releases, or inspect the source code yourself.</p>
+      <div class="acts" style="margin-top:22px">
+        <a class="btn" href="https://github.com/Xtrizer/FakayaaTunes/releases/latest"><i class="fa-brands fa-github" aria-hidden="true"></i>Download latest APK</a>
+        <a class="ghost glass" href="https://github.com/Xtrizer/FakayaaTunes">Source code</a>
+      </div>
+    </div>
+    <img src="happy.png" alt="">
+  </div>
+</section>
+
+<footer class="wrap">
+  <span>FakayaaTunes · Open source under GPLv3 · Music belongs to its respective owners.</span>
+  <div class="flinks">
+    <a href="https://github.com/Xtrizer/FakayaaTunes">GitHub</a>
+    <a href="https://github.com/Xtrizer/FakayaaTunes/releases">Releases</a>
+    <a href="https://github.com/Xtrizer/FakayaaTunes/issues">Report an issue</a>
+    <a href="https://github.com/Xtrizer/FakayaaTunes/blob/main/LICENSE">GPLv3 License</a>
+  </div>
+</footer>
 
 <script>
 (()=>{
-const $=id=>document.getElementById(id), all=q=>[...document.querySelectorAll(q)], audio=new Audio();
-const TRACK='2cVqZ3bSwuUjpyWKSUbTXM';
-const tracks=[{t:'Teeth',a:'5 Seconds of Summer'}];
-let cur=0, ctrl=null, spReady=false, playing=false, pos=0, dur=215, last=Date.now(), now=-1, lrc=null, ownCover=false;
-const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
-const mode=()=>tracks[cur].url?'file':spReady?'spotify':'demo';
-const sample=['Glass on the screen','Color from the cover','A record starts to turn','The room goes quiet','Your song finds the light','Each line arrives on time','Swipe up and follow','Let the next one fade in','Play it once again'];
-let lines=[];
-function build(){
-  const list=lrc||sample.map((w,i)=>({w,at:null,i}));
-  lines=list.map((l,i)=>{const b=document.createElement('button');b.textContent=l.w;b.onclick=()=>seek(l.at??i*dur/list.length+.05);return b});
-  $('lines').replaceChildren(...lines); now=-1;
-}
-function paint(){
-  const p=Math.min(100,pos/dur*100||0);
-  all('.seek').forEach(x=>{x.value=p*10;x.style.setProperty('--p',p+'%')}); $('bar').style.width=p+'%';
-  all('.cur').forEach(e=>e.textContent=fmt(pos)); all('.dur').forEach(e=>e.textContent=fmt(dur));
-  let n=lrc?lrc.reduce((k,l,i)=>l.at<=pos?i:k,0):Math.min(lines.length-1,Math.floor(pos/dur*lines.length));
-  if(n!==now&&lines[n]&&!$('lyr').offsetParent)return;
-  if(n!==now&&lines[n]){now=n;lines.forEach((l,i)=>l.classList.toggle('now',i===n));$('lines').scrollTo({top:lines[n].offsetTop-lines[0].offsetTop-60,behavior:'smooth'})}
-}
-function setPlaying(v){
-  if(v===playing)return; playing=v; last=Date.now();
-  all('.ico').forEach(i=>i.setAttribute('d',v?'M9 5v14M15 5v14':'M8 5l11 7-11 7z'));
-  all('.play').forEach(b=>b.setAttribute('aria-label',v?'Pause':'Play'));
-}
-function seek(s){
-  pos=Math.max(0,Math.min(dur,s));
-  if(mode()==='file')audio.currentTime=pos; else if(mode()==='spotify')ctrl.seek(Math.floor(pos));
-  paint();
-}
-const say=t=>$('status').textContent=t;
-function toggle(){
-  if(mode()==='file')audio.paused?audio.play().catch(()=>say('This file could not be played.')):audio.pause();
-  else if(mode()==='spotify')ctrl.togglePlay();
-  else{setPlaying(!playing);say('No sound here: YouTube is not available. Use the phone button to play your own file.')}
-}
-function load(i,start){
-  audio.pause(); if(ctrl)ctrl.pause(); setPlaying(false);
-  cur=(i+tracks.length)%tracks.length; pos=0; now=-1; const tr=tracks[cur];
-  all('.t').forEach(e=>e.textContent=tr.t); all('.a').forEach(e=>e.textContent=tr.a);
-  $('spwrap').hidden=!!tr.url; $('chip').textContent=tr.url?tr.kind:'AAC · 44.1 kHz';
-  if(tr.url){audio.src=tr.url;say('Playing from your device. Nothing is uploaded.')}
-  else{dur=215;say(spReady?'Teeth, full song, from the official video.':'YouTube is not available here.')}
-  if(cur&&lrc&&!tr.url){}
-  queue(); paint(); if(start)toggle();
-}
-function queue(){
-  $('que').replaceChildren(...tracks.map((tr,i)=>{const li=document.createElement('li'),b=document.createElement('button');b.textContent=tr.t+' · '+tr.a;if(i===cur)b.className='now';b.onclick=()=>load(i,true);li.appendChild(b);return li}));
-}
-const rand=()=>cur+1+Math.floor(Math.random()*(tracks.length-1));
-const step=n=>{if(tracks.length<2)return seek(0);load($('shuf').classList.contains('on')?rand():cur+n,playing)};
-all('.play').forEach(b=>b.onclick=toggle);
-all('.next').forEach(b=>b.onclick=()=>step(1)); all('.prev').forEach(b=>b.onclick=()=>pos>3?seek(0):step(-1));
-all('.seek').forEach(x=>x.oninput=e=>seek(e.target.value/1000*dur));
-for(const id of['like','shuf','rep'])$(id).onclick=e=>{const b=e.currentTarget,on=b.classList.toggle('on');b.setAttribute('aria-pressed',on)};
-const show=id=>{$('menu').hidden=true;$('lyr').hidden=id!=='lyr';$('queue').hidden=id!=='queue';now=-1;paint()};
-$('handle').onclick=$('openLyr').onclick=()=>show('lyr');
-all('.queBtn').forEach(b=>b.onclick=()=>show('queue')); $('openQue').onclick=()=>show('queue');
-all('.close').forEach(b=>b.onclick=()=>show(null));
-$('more').onclick=()=>$('menu').hidden=!$('menu').hidden;
-$('full').onclick=()=>{const p=$('player');document.fullscreenElement?document.exitFullscreen():p.requestFullscreen?.().catch(()=>say('Full screen is not available here.'))};
-let y0=null; $('player').addEventListener('touchstart',e=>y0=e.target.closest('.low')&&!e.target.closest('input')?e.touches[0].clientY:null,{passive:true});
-$('player').addEventListener('touchend',e=>{if(y0!==null&&y0-e.changedTouches[0].clientY>60)show('lyr')},{passive:true});
-function setCover(url){$('cover').style.backgroundImage='url("'+url+'")';$('cover').classList.add('has')}
-$('pic').onchange=e=>{const f=e.target.files[0];if(f){ownCover=true;setCover(URL.createObjectURL(f))}$('menu').hidden=true};
-$('cover').onclick=()=>$('pic').click();
-function addSongs(fs,start){
-  const first=tracks.length;
-  fs.forEach(f=>tracks.push({t:f.name.replace(/\.[^.]+$/,''),a:'From your device',kind:(f.name.split('.').pop()||'audio').toUpperCase(),url:URL.createObjectURL(f)}));
-  const keepLrc=lrc; load(first,start); if(keepLrc&&!lrc){lrc=keepLrc;build();paint()}
-}
-all('.songs').forEach(inp=>inp.onchange=e=>{
-  const fs=[...e.target.files]; if(!fs.length)return;
-  e.target.value=''; $('menu').hidden=true; addSongs(fs,true); store('readwrite',o=>o.put(fs[0],'song'));
+const $=id=>document.getElementById(id), all=q=>[...document.querySelectorAll(q)];
+
+// Theme switcher
+all('.looks button').forEach(b=>b.onclick=()=>{
+  document.body.dataset.look=b.dataset.l;
+  all('.looks button').forEach(x=>x.setAttribute('aria-pressed',x===b));
 });
-$('lrc').onchange=async e=>{
-  const f=e.target.files[0]; if(!f)return; const text=await f.text(), out=parseLrc(text);
-  if(out.length){useLrc(out);show('lyr');store('readwrite',o=>o.put(text,'lrc'))}else say('No timed lines found in that file.');
-  e.target.value=''; $('menu').hidden=true;
-};
-audio.onplay=()=>setPlaying(true); audio.onpause=()=>setPlaying(false);
-audio.ontimeupdate=()=>{pos=audio.currentTime;paint()};
-audio.onloadedmetadata=()=>{dur=audio.duration||dur;paint()};
-audio.onended=()=>{if($('rep').classList.contains('on'))audio.play();else if(tracks.length>1)load($('shuf').classList.contains('on')?rand():cur+1,true)};
-setInterval(()=>{const t=Date.now();if(mode()==='demo'&&playing){pos+=(t-last)/1000;if(pos>=dur)pos=0;paint()}last=t},250);
-all('.looks button').forEach(b=>b.onclick=()=>{document.body.dataset.look=b.dataset.l;all('.looks button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
 
-/* mini player: only once the big player has scrolled away */
-new IntersectionObserver(([e])=>$('mini').classList.toggle('off',e.isIntersecting||e.boundingClientRect.top>0)).observe($('player'));
+// Clean Markdown -> human-readable Google Play style bullet points
+function parseCleanNotes(raw){
+  if(!raw || !raw.trim()) return ['Performance improvements and general bug fixes.'];
+  const out=[];
+  const lines=raw.split(/\r?\n/);
+  let inCode=false;
+  for(const row of lines){
+    const t=row.trim();
+    if(t.startsWith('```')){inCode=!inCode;continue}
+    if(inCode || !t) continue;
+    if(/^#{1,6}\s/.test(t) || /^[-*_]{3,}$/.test(t)) continue;
+    if(/attachments\/assets|!\[/.test(t)) continue;
+    let clean=t
+      .replace(/^[-*+•]\s+/,'')
+      .replace(/^\d+\.\s+/,'')
+      .replace(/^>\s+/,'')
+      .replace(/\[([^\]]+)\]\([^)]*\)/g,'$1')
+      .replace(/\*\*([^*]+)\*\*/g,'$1')
+      .replace(/__([^_]+)__/g,'$1')
+      .replace(/`([^`]+)`/g,'$1')
+      .replace(/<[^>]+>/g,'')
+      .replace(/https?:\/\/\S+/g,'')
+      .replace(/\s{2,}/g,' ')
+      .trim();
+    if(clean.length>=8 && clean.length<=180 && !/^notes:?$/i.test(clean) && !/^found an issue/i.test(clean)){
+      out.push(clean);
+    }
+    if(out.length>=6) break;
+  }
+  return out.length ? out : ['Performance improvements, UI polish, and bug fixes.'];
+}
 
+function fmtDate(iso){
+  if(!iso) return '';
+  try{
+    return new Date(iso).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+  }catch{return ''}
+}
 
-/* official cover from Spotify, full song from the official YouTube video */
-fetch('https://open.spotify.com/oembed?url=https://open.spotify.com/track/2cVqZ3bSwuUjpyWKSUbTXM').then(r=>r.json()).then(j=>{if(j.thumbnail_url&&!ownCover)setCover(j.thumbnail_url)}).catch(()=>{});
-window.onYouTubeIframeAPIReady=()=>{
-  const el=document.createElement('div'); $('spwrap').appendChild(el);
-  const y=new YT.Player(el,{videoId:'JWeJHN5P-E8',width:'100%',height:'240',playerVars:{playsinline:1,rel:0},events:{
-    onReady:()=>{ctrl={togglePlay:()=>y.getPlayerState()===1?y.pauseVideo():y.playVideo(),pause:()=>y.pauseVideo(),seek:t=>y.seekTo(t,true)};spReady=true;dur=y.getDuration()||dur;if(!tracks[cur].url){setPlaying(false);pos=0;paint();say('Teeth, full song, from the official video.')}},
-    onStateChange:e=>{if(mode()==='spotify')setPlaying(e.data===1)},
-    onError:()=>{spReady=false;say('The video cannot play here. Watch it on YouTube or add your own file.')}
-  }});
-  setInterval(()=>{if(spReady&&mode()==='spotify'&&playing){pos=y.getCurrentTime();dur=y.getDuration()||dur;paint()}},300);
-};
-const sp=document.createElement('script'); sp.src='https://www.youtube.com/iframe_api';
-const off=()=>{if(!spReady&&!tracks[cur].url)say('YouTube is not available in this preview. Use the phone button to play your own file.')};
-sp.onerror=off; document.body.appendChild(sp); setTimeout(off,8000);
-const store=(mode,fn)=>new Promise(res=>{try{const o=indexedDB.open('fakayaa',1);o.onupgradeneeded=()=>o.result.createObjectStore('kv');o.onerror=()=>res();o.onsuccess=()=>{try{const t=o.result.transaction('kv',mode),r=fn(t.objectStore('kv'));t.oncomplete=()=>res(r&&r.result);t.onerror=()=>res()}catch(e){res()}}}catch(e){res()}});
-function parseLrc(text){const out=[];for(const row of text.split('\n')){const w=row.replace(/\[[^\]]*\]/g,'').trim();for(const m of row.matchAll(/\[(\d+):(\d+(?:\.\d+)?)\]/g))if(w)out.push({w,at:+m[1]*60+ +m[2]})}return out.sort((a,b)=>a.at-b.at)}
-function useLrc(out){lrc=out;build();$('lnote').textContent='Lyrics from your file, saved on this device.'}
-build(); queue(); paint();
-(async()=>{
-  const f=await store('readonly',o=>o.get('song')), text=await store('readonly',o=>o.get('lrc'));
-  if(f){addSongs([f],false)}
-  if(text){useLrc(parseLrc(text));paint()}
-})();
+// Fallback shown only if GitHub API is unreachable/rate-limited
+const FALLBACK=[
+  {
+    tag:'v1.0',
+    title:'Initial Release',
+    date:'Earlier release',
+    notes:['Local library + YouTube Music, SoundCloud & Audius playback','Adaptive Cover, Dark, AMOLED and Solid themes','Synced lyrics, equalizer and custom glass UI'],
+    url:'https://github.com/Xtrizer/FakayaaTunes/releases',
+    apk:'https://github.com/Xtrizer/FakayaaTunes/releases'
+  },
+  {
+    tag:'v2.0',
+    title:'FakayaaTunes v2.0',
+    date:'Previous release',
+    notes:['Vinyl disc carousel and refreshed Library sorting','Sharing Wall, Nearby Drop and Song Radar','Landscape layouts, widget updates and stability fixes'],
+    url:'https://github.com/Xtrizer/FakayaaTunes/releases',
+    apk:'https://github.com/Xtrizer/FakayaaTunes/releases'
+  },
+  {
+    tag:'v3.0',
+    title:'FakayaaTunes v3.0',
+    date:'Latest release',
+    notes:['Faster streaming, especially on slow Wi-Fi and mobile connections','Improved splash mascot animation for every screen size','Interactive Radar mascot reactions while identifying songs','Smoother performance and cleaner audio transitions','Bug fixes reported since v2.0'],
+    url:'https://github.com/Xtrizer/FakayaaTunes/releases/latest',
+    apk:'https://github.com/Xtrizer/FakayaaTunes/releases/latest'
+  }
+];
+
+let releases=FALLBACK.slice();
+let activeIdx=2;
+const slider=$('relSlider');
+const stopBtns=[...document.querySelectorAll('#relStops button')];
+
+function updateSliderFill(val){
+  const pct=(val/200)*100;
+  slider.style.setProperty('--p',pct+'%');
+}
+
+function renderStops(){
+  const labels=['Earlier','Previous','Latest'];
+  stopBtns.forEach((btn,i)=>{
+    const r=releases[i];
+    if(!r){btn.style.visibility='hidden';return}
+    btn.style.visibility='visible';
+    btn.querySelector('b').textContent=r.tag;
+    btn.querySelector('small').textContent=i===releases.length-1?'Latest':labels[i];
+    btn.setAttribute('aria-pressed',String(i===activeIdx));
+  });
+}
+
+function showRelease(idx,animate=true){
+  if(!releases[idx]) return;
+  activeIdx=idx;
+  const r=releases[idx];
+  const card=$('relCard');
+  const apply=()=>{
+    $('relVer').textContent=r.tag;
+    const isLatest=idx===releases.length-1;
+    const badge=$('relBadge');
+    badge.textContent=isLatest?'Latest':'Release';
+    badge.classList.toggle('old',!isLatest);
+    $('relDate').textContent=r.date||'';
+    $('relHeading').textContent=r.title && r.title!==r.tag ? r.title : "What's New";
+    const list=$('relList');
+    list.replaceChildren(...r.notes.map(line=>{
+      const li=document.createElement('li');
+      const dot=document.createElement('span');
+      dot.className='rel-dot';
+      const txt=document.createElement('span');
+      txt.textContent=line;
+      li.append(dot,txt);
+      return li;
+    }));
+    $('relDownload').href=r.apk||r.url;
+    $('relLink').href=r.url;
+    renderStops();
+  };
+  if(animate){
+    card.classList.add('swap');
+    setTimeout(()=>{apply();card.classList.remove('swap')},150);
+  } else {
+    apply();
+  }
+}
+
+// Smooth slide with 3 snap stops: 0 (0), 1 (100), 2 (200)
+slider.addEventListener('input',()=>{
+  const v=Number(slider.value);
+  updateSliderFill(v);
+  const nearest=Math.max(0,Math.min(releases.length-1,Math.round(v/100)));
+  if(nearest!==activeIdx) showRelease(nearest,true);
+});
+
+slider.addEventListener('change',()=>{
+  const target=activeIdx*100;
+  // Smooth snap animation
+  const start=Number(slider.value);
+  const t0=performance.now();
+  const dur=180;
+  function tick(now){
+    const k=Math.min(1,(now-t0)/dur);
+    const eased=1-Math.pow(1-k,3);
+    const val=start+(target-start)*eased;
+    slider.value=val;
+    updateSliderFill(val);
+    if(k<1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+});
+
+stopBtns.forEach(btn=>{
+  btn.onclick=()=>{
+    const i=Number(btn.dataset.idx);
+    if(!releases[i]) return;
+    showRelease(i,true);
+    const target=i*100;
+    const start=Number(slider.value);
+    const t0=performance.now();
+    const dur=220;
+    function tick(now){
+      const k=Math.min(1,(now-t0)/dur);
+      const eased=1-Math.pow(1-k,3);
+      const val=start+(target-start)*eased;
+      slider.value=val;
+      updateSliderFill(val);
+      if(k<1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  };
+});
+
+// Initial render
+updateSliderFill(200);
+showRelease(2,false);
+
+// Fetch latest 3 releases live from GitHub Releases API (read-only)
+fetch('https://api.github.com/repos/Xtrizer/FakayaaTunes/releases?per_page=10',{
+  headers:{Accept:'application/vnd.github+json'}
+})
+.then(r=>r.ok?r.json():Promise.reject())
+.then(arr=>{
+  if(!Array.isArray(arr) || !arr.length) return;
+  const clean=arr.filter(x=>!x.draft).slice(0,3).reverse(); // oldest -> newest (0, 1, 2)
+  if(!clean.length) return;
+  releases=clean.map(item=>{
+    const apkAsset=(item.assets||[]).find(a=>/\.apk$/i.test(a.name||''));
+    return {
+      tag: item.tag_name || item.name || 'Release',
+      title: item.name && item.name!==item.tag_name ? item.name : "What's New",
+      date: fmtDate(item.published_at),
+      notes: parseCleanNotes(item.body||''),
+      url: item.html_url || 'https://github.com/Xtrizer/FakayaaTunes/releases',
+      apk: (apkAsset && apkAsset.browser_download_url) || item.html_url || 'https://github.com/Xtrizer/FakayaaTunes/releases/latest'
+    };
+  });
+  slider.max=String(Math.max(0,(releases.length-1)*100));
+  const lastIdx=releases.length-1;
+  slider.value=String(lastIdx*100);
+  updateSliderFill(lastIdx*100);
+  showRelease(lastIdx,false);
+  $('relSource').textContent=`Loaded live from GitHub Releases (${releases.length} latest versions)`;
+})
+.catch(()=>{
+  $('relSource').textContent='Showing cached release highlights (GitHub Releases offline or rate-limited)';
+});
 })();
 </script>
 </body>
