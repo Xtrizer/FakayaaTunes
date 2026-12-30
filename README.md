@@ -20,6 +20,9 @@
     <a href="#download--installation">Install</a> •
     <a href="#architecture--tech-stack">Architecture</a> •
     <a href="#license--legal-disclaimer">Legal</a>
+    <a href="https://xtrizer.github.io/FakayaaTunes/">
+  <img src="https://img.shields.io/badge/WEBSITE-VISIT-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website" />
+</a>
   </p>
 
   <p>
