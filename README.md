@@ -1,47 +1,44 @@
-<p align="center">
-  <img width="546" height="368" alt="logo" src="https://github.com/user-attachments/assets/680c276c-97d5-40da-9d91-5377f8e9cc58" />
-</p>
+&lt;div align=&quot;center&quot;&gt;
 
-<div align="center">
+  &lt;img width=&quot;3488&quot; height=&quot;752&quot; alt=&quot;FakayaaTunes Banner&quot; src=&quot;https://github.com/user-attachments/assets/fb044124-9e20-4911-a3ea-b72aeeec6849&quot; /&gt;
 
-  <img width="2616" height="748" alt="Screenshot_20261227_182029" src="https://github.com/user-attachments/assets/20a87710-9176-4614-86ce-bf3730eca2f9" />
+  &lt;h1&gt;FakayaaTunes&lt;/h1&gt;
 
-  <h1>FakayaaTunes</h1>
+  &lt;p&gt;
+    &lt;strong&gt;A free, open-source Android music player combining your local library with YouTube Music, SoundCloud, and Audius behind a smooth Glassmorphism UI.&lt;/strong&gt;
+  &lt;/p&gt;
 
-  <p>
-    <strong>A hybrid music client for Android focused on clean Glassmorphism aesthetics, tactile vinyl physics, and seamless multi-source streaming.</strong>
-  </p>
+  &lt;p&gt;
+    &lt;em&gt;Adaptive Cover Colors + Vinyl Disc Library + Built-in Radar + Share-to-Play + AudioFX&lt;/em&gt;
+  &lt;/p&gt;
 
-  <p>
-    <em>Adaptive Cover Colors + Vinyl Disc Library + YouTube Music + SoundCloud + Audius + Built-in AudioFX</em>
-  </p>
+  &lt;p&gt;
+    &lt;a href=&quot;https://github.com/Xtrizer/FakayaaTunes/releases&quot;&gt;&lt;strong&gt;⬇ Download v3.0 APK&lt;/strong&gt;&lt;/a&gt; •
+    &lt;a href=&quot;https://xtrizer.github.io/FakayaaTunes/&quot;&gt;Website&lt;/a&gt; •
+    &lt;a href=&quot;#showcase&quot;&gt;Showcase&lt;/a&gt; •
+    &lt;a href=&quot;#key-features&quot;&gt;Features&lt;/a&gt; •
+    &lt;a href=&quot;#download--installation&quot;&gt;Install&lt;/a&gt; •
+    &lt;a href=&quot;#architecture--tech-stack&quot;&gt;Architecture&lt;/a&gt; •
+    &lt;a href=&quot;#license--legal-disclaimer&quot;&gt;Legal&lt;/a&gt;
+  &lt;/p&gt;
 
-  <p>
-    <a href="#showcase">Showcase</a> •
-    <a href="#key-features">Features</a> •
-    <a href="#download--installation">Download</a> •
-    <a href="#architecture--tech-stack">Architecture</a> •
-    <a href="#open-source-credits">Open-Source</a> •
-    <a href="#license--legal-disclaimer">License</a>
-  </p>
+  &lt;p&gt;
+    &lt;a href=&quot;https://github.com/Xtrizer/FakayaaTunes/releases&quot;&gt;
+      &lt;img src=&quot;https://img.shields.io/badge/RELEASE-V3.0-8B5CF6?style=for-the-badge&amp;logo=github&amp;logoColor=white&quot; alt=&quot;Release v3.0&quot; /&gt;
+    &lt;/a&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/STATUS-STABLE-22C55E?style=for-the-badge&quot; alt=&quot;Stable&quot; /&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/LICENSE-GPLV3-A855F7?style=for-the-badge&amp;logo=gnu&amp;logoColor=white&quot; alt=&quot;License GPLv3&quot; /&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/PLATFORM-ANDROID%208.0%2B-10B981?style=for-the-badge&amp;logo=android&amp;logoColor=white&quot; alt=&quot;Android 8.0+&quot; /&gt;
+    &lt;br /&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/ADS%20%26%20TRACKERS-NONE-16A34A?style=for-the-badge&quot; alt=&quot;No Ads or Trackers&quot; /&gt;
+    &lt;a href=&quot;https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Xtrizer/FakayaaTunes&quot;&gt;
+      &lt;img src=&quot;https://img.shields.io/badge/GET%20IT%20ON-OBTAINIUM-5B21B6?style=for-the-badge&quot; alt=&quot;Get it on Obtainium&quot; /&gt;
+    &lt;/a&gt;
+  &lt;/p&gt;
 
-  <p>
-    <img src="https://img.shields.io/badge/RELEASE-V0.1.0--BETA.1-5865F2?style=for-the-badge&logo=github&logoColor=white" alt="Release" />
-    <img src="https://img.shields.io/badge/STATUS-PUBLIC%20BETA%201-F59E0B?style=for-the-badge" alt="Status" />
-    <img src="https://img.shields.io/badge/LICENSE-GPLV3-A855F7?style=for-the-badge&logo=gnu&logoColor=white" alt="License" />
-    <img src="https://img.shields.io/badge/PLATFORM-ANDROID%208.0%2B-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Platform" />
-    <br />
-    <img src="https://img.shields.io/badge/SOURCE-OPEN%20SOURCE-22C55E?style=for-the-badge" alt="Open Source" />
-   <a href="https://xtrizer.github.io/FakayaaTunes/">
-    <img src="https://img.shields.io/badge/WEBSITE-VISIT-E6C7C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-  </p>
+&lt;/div&gt;
 
-</div>
-
-<!-- ======================================================================= -->
-<!-- APP LOGO: Replace the src path below with your logo (e.g. assets/logo.png) -->
-<!-- ======================================================================= -->
+---
 
 ## ☀️ About the Project
 
@@ -51,41 +48,32 @@ Built from the ground up with **Jetpack Compose** and **AndroidX Media3**, Fakay
 
 No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-party trackers. All favorites, listening history, and preferences stay locally on your device, and the entire codebase is open-source under the **GNU General Public License v3.0**.
 
-> ⚠️ **Public Beta Notice (`Beta 1`):** This is the first public beta release of FakayaaTunes. Active development is ongoing; please report any bugs or share suggestions in the [Issues](https://www.google.com/search?q=..%2F..%2Fissues) section.
+> **Current Release (`v3.0`):** Active development is ongoing. If you run into any bugs or have feature requests, please open an issue in the [Issues](https://www.google.com/search?q=..%2F..%2Fissues) section.
 
 ---
 
 ## 📸 Showcase
 
-<!-- ======================================================================= -->
-<!-- SCREENSHOTS: Add your screenshot paths inside the src="" attributes below -->
-<!-- ======================================================================= -->
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="33%" align="center"><img src="assets/screenshots/jpg1.jpg" alt="Screen 1" width="100%" style="border-radius: 16px;" /></td>
-      <td width="33%" align="center"><img src="assets/screenshots/jpg2.jpg" alt="Screen 2" width="100%" style="border-radius: 16px;" /></td>
-      <td width="33%" align="center"><img src="assets/screenshots/jpg3.jpg" alt="Screen 3" width="100%" style="border-radius: 16px;" /></td>
-    </tr>
-    <tr>
-      <td width="33%" align="center"><img src="assets/screenshots/jpg4.jpg" alt="Screen 4" width="100%" style="border-radius: 16px;" /></td>
-      <td width="33%" align="center"><img src="assets/screenshots/jpg5.jpg" alt="Screen 5" width="100%" style="border-radius: 16px;" /></td>
-      <td width="33%" align="center"><img src="assets/screenshots/jpg6.jpg" alt="Screen 6" width="100%" style="border-radius: 16px;" /></td>
-    </tr>
-    <tr>
-      <td width="33%" align="center"><img src="assets/screenshots/jpg7.jpg" alt="Screen 7" width="100%" style="border-radius: 16px;" /></td>
-      <td width="33%" align="center"><img src="assets/screenshots/jpg8.jpg" alt="Screen 8" width="100%" style="border-radius: 16px;" /></td>
-      <td width="33%" align="center"><img src="assets/screenshots/jpg9.jpg" alt="Screen 9" width="100%" style="border-radius: 16px;" /></td>
-    </tr>
-  </table>
-</div>
+&lt;div align=&quot;center&quot;&gt;
+  &lt;table&gt;
+    &lt;tr&gt;
+      &lt;td width=&quot;33%&quot; align=&quot;center&quot;&gt;&lt;img src=&quot;assets/screenshots/jpg1.jpg&quot; alt=&quot;Screen 1&quot; width=&quot;100%&quot; style=&quot;border-radius: 16px;&quot; /&gt;&lt;/td&gt;
+      &lt;td width=&quot;33%&quot; align=&quot;center&quot;&gt;&lt;img src=&quot;assets/screenshots/jpg2.jpg&quot; alt=&quot;Screen 2&quot; width=&quot;100%&quot; style=&quot;border-radius: 16px;&quot; /&gt;&lt;/td&gt;
+      &lt;td width=&quot;33%&quot; align=&quot;center&quot;&gt;&lt;img src=&quot;assets/screenshots/jpg3.jpg&quot; alt=&quot;Screen 3&quot; width=&quot;100%&quot; style=&quot;border-radius: 16px;&quot; /&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td width=&quot;33%&quot; align=&quot;center&quot;&gt;&lt;img src=&quot;assets/screenshots/jpg4.jpg&quot; alt=&quot;Screen 4&quot; width=&quot;100%&quot; style=&quot;border-radius: 16px;&quot; /&gt;&lt;/td&gt;
+      &lt;td width=&quot;33%&quot; align=&quot;center&quot;&gt;&lt;img src=&quot;assets/screenshots/jpg5.jpg&quot; alt=&quot;Screen 5&quot; width=&quot;100%&quot; style=&quot;border-radius: 16px;&quot; /&gt;&lt;/td&gt;
+      &lt;td width=&quot;33%&quot; align=&quot;center&quot;&gt;&lt;img src=&quot;assets/screenshots/jpg6.jpg&quot; alt=&quot;Screen 6&quot; width=&quot;100%&quot; style=&quot;border-radius: 16px;&quot; /&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;
+&lt;/div&gt;
 
 ---
 
-<div align="center">
-  <img src="assets/FakayaaTunes_Mascot_Animation.gif" alt="FakayaaTunes Animated Mascot" width="280" style="border-radius: 20px;" />
-</div>
+&lt;div align=&quot;center&quot;&gt;
+  &lt;img src=&quot;assets/FakayaaTunes_Mascot_Animation.gif&quot; alt=&quot;FakayaaTunes Animated Mascot&quot; width=&quot;280&quot; style=&quot;border-radius: 20px;&quot; /&gt;
+&lt;/div&gt;
 
 ---
 
@@ -97,7 +85,7 @@ No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-p
 * 📡 **Interactive Radar reactions:** The mascot inside Radar now reacts live while identifying songs — celebrating when a track is found and reacting when a match isn't found.
 * 🔋 **Smoother performance:** Reduced background battery and CPU usage for a lighter, smoother experience.
 * 🎧 **Cleaner audio transitions:** Improved crossfade transitions and caching so playback stays uninterrupted.
-* 🐛 **Bug fixes:** Fixed several playback, UI, and stability issues reported since v2.0.
+* 🐛 **Bug fixes:** Fixed playback, UI, and stability issues reported since v2.0.
 
 ### 🎛️ Hybrid Playback Engine, Hi-Res FLAC & AudioFX
 * **Dual-Engine & Lossless Routing:** Seamlessly routes local audio files, **Hi-Res FLAC** streams, SoundCloud streams, and Audius tracks through **AndroidX Media3 (`ExoPlayer`)** with chunked streaming and automatic network stall recovery, while routing YouTube Music tracks through an optimized, pre-warmed Chromium audio engine.
@@ -107,10 +95,11 @@ No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-p
 * **Built-in AudioFX, DSP & Playback Tools:** Hardware-backed multi-band Equalizer with presets, Bass Boost, Virtualizer (Surround Sound), custom **DSP Audio Processor**, **Loudness Normalization**, **Gapless / Crossfade**, **Speed & Pitch controls**, and a **Sleep Timer**.
 * **Android Auto, Widget & Voice Control:** Full **Android Auto** media library support, a **Home Screen Widget**, Google Assistant `"Play ..."` intent support, lock-screen artwork, audio output routing (Speaker / Bluetooth), and headset button controls.
 
-### 🌐 Multi-Source Catalog, Song Radar & Lyrics
+### 🌐 Multi-Source Catalog, Song Radar & Share-to-Play
 * **YouTube Music, SoundCloud & Audius:** Songs-only search filtering (`WEB_REMIX`), automatic *Up-Next* continuous radio queues (`RDAMVM`), SoundCloud track/remix search (with automatic `client_id` rotation), and free independent music on Audius.
+* **Share-to-Play from TikTok & Instagram:** Send any song directly from TikTok or Instagram via the Android **Share** button and start listening inside FakayaaTunes without copying links.
 * **Spotify & YouTube Playlist Importer:** Import playlists directly from **Spotify** or **YouTube / YouTube Music** links with automatic track matching.
-* **Song Radar & Voice Search:** Built-in microphone **Song Recognition** (`SongRecognizer`) to identify songs playing around you, plus in-app **Voice Search**.
+* **Song Radar & Voice Search:** Built-in microphone **Song Recognition** (`SongRecognizer`) to identify songs playing around you with live mascot reactions, plus in-app **Voice Search**.
 * **Synchronized Lyrics & Lyric Cards:** Real-time synced lyrics (`LRC` & `TTML`) with a built-in **Lyric Card Sharer** to export stylized quote cards.
 * **Daily-Seeded Feeds & Your Mix:** Personalized *Your Mix*, *Trending Now*, *Artists* (with album & track browsing), *More to Explore*, *New Releases*, and curated *Mood & Genre Categories* that refresh daily.
 
@@ -131,52 +120,68 @@ No subscriptions. No advertisements. Zero telemetry, crash reporters, or third-p
 * **Full Landscape Support & 120Hz Smoothness:** Dedicated two-pane split layouts for Player, Library, Search, and Wall, paired with native **120Hz / high refresh rate** display mode locking and GPU-cached backdrop blur.
 * **5 Custom App Icons:** Switch between *Classic*, *Ocean*, *Sunset*, *Violet*, and *Light* launcher icons.
 
-### 🐛 Bug Fixes & Stability Improvements (vs v1.1)
+### 🐛 Bug Fixes & Stability Improvements (vs v2.0)
+* Fixed version reporting so v3.0 builds always display the correct version number and stop prompting to re-update.
 * Fixed a crash when filtering the Library carousel with search queries (`VinylCarousel` index bounds).
 * Fixed category chips overflowing over the vinyl disc area and improved two-pane alignment in landscape mode.
 * Fixed soft keyboard overlap on modal frosted-glass dialogs (`Create Playlist`, `Tag Editor`, `Download Destination`).
-* Removed accidental long-press menu triggers on drag-to-reorder song rows while keeping the `⋮` options button.
 * Hardened stream cache self-healing, network stall recovery, and release build stability.
 
 ---
 
 ## 📥 Download & Installation
 
-<div align="center">
-  <table>
-    <tr>
-      <th align="center">GitHub Releases</th>
-      <th align="center">GitHub Actions (CI Builds)</th>
-      <th align="center">Release Status</th>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="../../releases">
-          <img src="https://img.shields.io/badge/GITHUB%20RELEASES-DOWNLOAD%20APK-6f42c1?style=for-the-badge&logo=github" alt="GitHub Releases" />
-        </a>
-      </td>
-      <td align="center">
-        <a href="../../actions">
-          <img src="https://img.shields.io/badge/WORKFLOW%20CI-LATEST%20BUILD-0969da?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-        </a>
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/CHANNEL-BETA%201-d97706?style=for-the-badge" alt="Beta 1 Channel" />
-      </td>
-    </tr>
-  </table>
-</div>
+&lt;div align=&quot;center&quot;&gt;
+  &lt;table&gt;
+    &lt;tr&gt;
+      &lt;th align=&quot;center&quot;&gt;GitHub Releases&lt;/th&gt;
+      &lt;th align=&quot;center&quot;&gt;Obtainium (Auto-Updates)&lt;/th&gt;
+      &lt;th align=&quot;center&quot;&gt;GitHub Actions (CI)&lt;/th&gt;
+      &lt;th align=&quot;center&quot;&gt;Release Status&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td align=&quot;center&quot;&gt;
+        &lt;a href=&quot;https://github.com/Xtrizer/FakayaaTunes/releases&quot;&gt;
+          &lt;img src=&quot;https://img.shields.io/badge/GITHUB%20RELEASES-DOWNLOAD%20APK-6f42c1?style=for-the-badge&amp;logo=github&quot; alt=&quot;GitHub Releases&quot; /&gt;
+        &lt;/a&gt;
+      &lt;/td&gt;
+      &lt;td align=&quot;center&quot;&gt;
+        &lt;a href=&quot;https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Xtrizer/FakayaaTunes&quot;&gt;
+          &lt;img src=&quot;https://img.shields.io/badge/OBTAINIUM-ADD%20REPO-5B21B6?style=for-the-badge&quot; alt=&quot;Add to Obtainium&quot; /&gt;
+        &lt;/a&gt;
+      &lt;/td&gt;
+      &lt;td align=&quot;center&quot;&gt;
+        &lt;a href=&quot;https://github.com/Xtrizer/FakayaaTunes/actions&quot;&gt;
+          &lt;img src=&quot;https://img.shields.io/badge/WORKFLOW%20CI-LATEST%20BUILD-0969da?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white&quot; alt=&quot;GitHub Actions&quot; /&gt;
+        &lt;/a&gt;
+      &lt;/td&gt;
+      &lt;td align=&quot;center&quot;&gt;
+        &lt;img src=&quot;https://img.shields.io/badge/CHANNEL-V3.0%20STABLE-16A34A?style=for-the-badge&quot; alt=&quot;v3.0 Stable&quot; /&gt;
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;
+&lt;/div&gt;
+
+### With Obtainium
+Tap the **Obtainium** badge above on your Android phone, or add `https://github.com/Xtrizer/FakayaaTunes` directly inside Obtainium to receive automatic updates as soon as new releases are published.
+
+### Verify Your Download
+To verify the integrity and signing certificate of any downloaded APK locally:
+
+```bash
+apksigner verify --print-certs FakayaaTunes-v3.0.apk
+```
 
 ### Building from Source
 
 ```bash
-git clone https://github.com/Xtrizer/Fakayaa-Tunes.git
-cd Fakayaa-Tunes/FakayaaTunes
+git clone https://github.com/Xtrizer/FakayaaTunes.git
+cd FakayaaTunes
 ./gradlew assembleRelease
 # Built APK will be located at: app/build/outputs/apk/release/
 ```
 
-*Prerequisites: Android Studio, JDK 17, Android SDK 34+ (`minSdk 26`, `targetSdk 34`).*
+*Prerequisites: Android Studio, JDK 17, Android SDK 35 (`minSdk 26`, `targetSdk 35`).*
 
 ---
 
@@ -215,12 +220,14 @@ See the [LICENSE](https://www.google.com/search?q=LICENSE) file for full details
 
 ### Disclaimer
 
-**FakayaaTunes** is an independent, open-source third-party client. It is **not affiliated with, endorsed, or sponsored by Google LLC, YouTube Music, SoundCloud Global Limited & Co. KG, or Audius Inc.** All trademarks, service marks, and content belong to their respective owners. This application is intended for personal, non-commercial use only.
+* **No music is hosted:** FakayaaTunes has no servers hosting copyrighted audio files. It plays local files stored on your device and connects directly to third-party sources from your phone.
+* **Independent client:** FakayaaTunes is **not affiliated with, endorsed, or sponsored by Google LLC, YouTube Music, Spotify AB, SoundCloud Global Limited & Co. KG, TikTok, Instagram, or Audius Inc.** All trademarks, service marks, and content belong to their respective owners.
+* **Personal use:** This application is provided free of charge under GPLv3 for personal, non-commercial use only.
 
 ---
 
-<div align="center">
+&lt;div align=&quot;center&quot;&gt;
 
 Crafted with ❤️ and attention to every frame. Enjoy the music! 🎶
 
-</div>
+&lt;/div&gt;
