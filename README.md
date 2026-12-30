@@ -20,9 +20,6 @@
     <a href="#download--installation">Install</a> •
     <a href="#architecture--tech-stack">Architecture</a> •
     <a href="#license--legal-disclaimer">Legal</a>
-    <a href="https://xtrizer.github.io/FakayaaTunes/">
-  <img src="https://img.shields.io/badge/WEBSITE-VISIT-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website" />
-</a>
   </p>
 
   <p>
@@ -37,6 +34,9 @@
     <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/Xtrizer/FakayaaTunes">
       <img src="https://img.shields.io/badge/GET%20IT%20ON-OBTAINIUM-5B21B6?style=for-the-badge" alt="Get it on Obtainium" />
     </a>
+    <a href="https://xtrizer.github.io/FakayaaTunes/">
+  <img src="https://img.shields.io/badge/WEBSITE-VISIT-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website" />
+</a>
   </p>
 
 </div>
