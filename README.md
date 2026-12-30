@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img width="3488" height="752" alt="FakayaaTunes Banner" src="https://github.com/user-attachments/assets/fb044124-9e20-4911-a3ea-b72aeeec6849" />
+<img width="2620" height="732" alt="Screenshot_20261230_202324" src="https://github.com/user-attachments/assets/5b6f3b82-1407-4b8c-b9ca-397108219df4" />
 
   <h1>FakayaaTunes</h1>
 
